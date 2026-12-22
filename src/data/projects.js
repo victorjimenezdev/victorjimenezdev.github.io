@@ -118,13 +118,13 @@ export const personalProjects = [
     type: 'personal',
   },
   {
-    id: 'fleet-alerts',
-    title: 'Fleet alert service',
+    id: 'resilient-aws',
+    title: 'Resilient AWS service',
     description:
-      'A Python service for AWS Lambda and API Gateway that validates vehicle events and sends emergency alerts, with k6 load tests.',
-    tags: ['Python', 'AWS Lambda', 'Load testing'],
+      'A diploma team project: a Python API on AWS Lambda that degrades and recovers in stages, with DynamoDB state, CloudWatch metrics and k6 tests.',
+    tags: ['Python', 'AWS Lambda', 'Resilience'],
     type: 'personal',
-    link: 'https://github.com/victorjimenezdev/m2-alerta-flota-python',
+    link: 'https://github.com/victorjimenezdev/m3-arquitecturas-resilientes',
   },
   {
     id: 'jira-extractor',

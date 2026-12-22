@@ -38,7 +38,7 @@ Recent work includes a Next.js and TypeScript operations dashboard and a React a
 
 The portfolio displays 17 entries: 11 professional sector groups and 6 personal projects. The professional filter shows 11 sectors totaling 60 project contributions; the personal filter shows 6 projects.
 
-My public personal projects are a Python fleet alert service on AWS Lambda, a Jira ticket extractor in JavaScript, Project Context Connector for Drupal and Project Context Connector for WordPress. Two private builds are a video streaming platform (Next.js, GraphQL, Socket.IO and AWS CDK) and AI workflow tooling in Rust (command-line tools, an MCP server and a suite for web validations). VictorStack contains my technical writing and automation projects.
+My public projects are a resilient AWS service in Python (a diploma team project with staged degradation and recovery), a Jira ticket extractor in JavaScript, Project Context Connector for Drupal and Project Context Connector for WordPress. Two private builds are a video streaming platform (Next.js, GraphQL, Socket.IO and AWS CDK) and AI workflow tooling in Rust (command-line tools, an MCP server and a suite for web validations). VictorStack contains my technical writing and automation projects.
 
 ## Links
 

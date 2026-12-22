@@ -119,9 +119,9 @@
       "summary": "Rust command-line tools that coordinate AI coding agents and enforce safety and quality checks. They include an MCP server and a suite for web validations. Private repository."
     },
     {
-      "name": "Fleet alert service",
-      "url": "https://github.com/victorjimenezdev/m2-alerta-flota-python",
-      "summary": "Python service for AWS Lambda and API Gateway that validates vehicle events and sends emergency alerts, with k6 load tests."
+      "name": "Resilient AWS service",
+      "url": "https://github.com/victorjimenezdev/m3-arquitecturas-resilientes",
+      "summary": "Diploma team project: a Python API on AWS Lambda that degrades and recovers in stages, with DynamoDB state, CloudWatch metrics, CloudFormation and k6 tests."
     },
     {
       "name": "Jira ticket extractor",
