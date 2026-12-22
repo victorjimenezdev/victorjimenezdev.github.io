@@ -67,6 +67,15 @@ def short_display_url(url: str) -> str:
     return re.sub(r"^https?://", "", url).rstrip("/")
 
 
+def role_line(role: str, dates: str, style: ParagraphStyle) -> Paragraph:
+    """Return the role title with its dates on the same line."""
+    return Paragraph(
+        f'{escape(role)}&nbsp;&nbsp; <font name="Vera" size="8.3" '
+        f'color="#464E5F">{escape(dates)}</font>',
+        style,
+    )
+
+
 def bookmark_paragraph(
     markup: str,
     style: ParagraphStyle,
@@ -156,10 +165,10 @@ def generate() -> Path:
         "body": ParagraphStyle(
             "body",
             fontName="Vera",
-            fontSize=9,
-            leading=13,
+            fontSize=8.7,
+            leading=11.8,
             textColor=INK,
-            spaceAfter=5,
+            spaceAfter=4,
             alignment=TA_LEFT,
         ),
         "name": ParagraphStyle(
@@ -200,7 +209,7 @@ def generate() -> Path:
             fontSize=10,
             leading=13,
             textColor=BRAND,
-            spaceBefore=10,
+            spaceBefore=7,
             spaceAfter=3,
             keepWithNext=True,
         ),
@@ -220,60 +229,51 @@ def generate() -> Path:
             fontSize=9.2,
             leading=13,
             textColor=SLATE,
-            spaceAfter=2,
+            spaceAfter=3,
             keepWithNext=True,
         ),
         "skill_label": ParagraphStyle(
             "skill_label",
             fontName="VeraBold",
-            fontSize=8.8,
-            leading=12.5,
+            fontSize=8.6,
+            leading=11.6,
             textColor=INK,
             spaceAfter=0,
         ),
         "skill_text": ParagraphStyle(
             "skill_text",
             fontName="Vera",
-            fontSize=8.8,
-            leading=12.5,
+            fontSize=8.6,
+            leading=11.6,
             textColor=INK,
             spaceAfter=0,
-        ),
-        "date": ParagraphStyle(
-            "date",
-            fontName="Vera",
-            fontSize=8.3,
-            leading=11.5,
-            textColor=MUTED,
-            spaceAfter=4,
-            keepWithNext=True,
         ),
         "bullet": ParagraphStyle(
             "bullet",
             fontName="Vera",
-            fontSize=9,
-            leading=13,
+            fontSize=8.7,
+            leading=11.8,
             textColor=INK,
-            leftIndent=11,
-            firstLineIndent=-11,
-            spaceAfter=4.2,
+            leftIndent=7.9,
+            firstLineIndent=-7.9,
+            spaceAfter=2.6,
         ),
         "project_title": ParagraphStyle(
             "project_title",
             fontName="VeraBold",
-            fontSize=9.5,
-            leading=13.5,
-            textColor=LINK,
-            spaceAfter=2,
+            fontSize=8.5,
+            leading=11.8,
+            textColor=INK,
+            spaceAfter=1,
             keepWithNext=True,
         ),
-        "project_url": ParagraphStyle(
-            "project_url",
+        "project_text": ParagraphStyle(
+            "project_text",
             fontName="Vera",
-            fontSize=8.3,
-            leading=12.5,
-            textColor=MUTED,
-            spaceAfter=8,
+            fontSize=8.5,
+            leading=11.6,
+            textColor=INK,
+            spaceAfter=4,
         ),
         "page_header": ParagraphStyle(
             "page_header",
@@ -296,9 +296,10 @@ def generate() -> Path:
     for label, url in data["links"].items():
         link_descriptions[url] = f"Open {label}: {url}"
     for project in data["projects"]:
-        link_descriptions[project["url"]] = (
-            f"Open {project['name']} on GitHub: {project['url']}"
-        )
+        if "url" in project:
+            link_descriptions[project["url"]] = (
+                f"Open {project['name']} on GitHub: {project['url']}"
+            )
 
     output = ROOT / "public/Victor_Jimenez_CV.pdf"
     doc = AccessibleCVTemplate(
@@ -387,8 +388,8 @@ def generate() -> Path:
                 ("LEFTPADDING", (0, 0), (-1, -1), 0),
                 ("RIGHTPADDING", (0, 0), (0, -1), 10),
                 ("RIGHTPADDING", (1, 0), (1, -1), 0),
-                ("TOPPADDING", (0, 0), (-1, -1), 3),
-                ("BOTTOMPADDING", (0, 0), (-1, -1), 3.5),
+                ("TOPPADDING", (0, 0), (-1, -1), 2),
+                ("BOTTOMPADDING", (0, 0), (-1, -1), 2.8),
                 ("LINEBELOW", (0, 0), (-1, -2), 0.4, ROW_RULE),
             ]
         )
@@ -412,8 +413,7 @@ def generate() -> Path:
                 bookmark_title=f"{current['employer']} - {current['role']}",
                 bookmark_level=1,
             ),
-            paragraph(current["role"], styles["role"]),
-            paragraph(current["dates"], styles["date"]),
+            role_line(current["role"], current["dates"], styles["role"]),
             paragraph(current["summary"], styles["body"]),
         ]
     )
@@ -442,43 +442,44 @@ def generate() -> Path:
                         bookmark_title=f"{role['employer']} - {role['role']}",
                         bookmark_level=1,
                     ),
-                    paragraph(role["role"], styles["role"]),
-                    paragraph(role["dates"], styles["date"]),
+                    role_line(role["role"], role["dates"], styles["role"]),
                     paragraph(role["summary"], styles["body"]),
-                    Spacer(1, 5),
+                    Spacer(1, 3),
                 ]
             )
         )
 
     story.extend(
-        section_heading(
-            "Selected personal projects", "sec-projects", styles["section"]
-        )
+        section_heading("Selected personal projects", "sec-projects", styles["section"])
     )
     for index, project in enumerate(data["projects"]):
+        url = project.get("url")
+        title = escape(project["name"])
+        if url:
+            project_link = link(short_display_url(url), url)
+            title += f'<font name="Vera">{SEPARATOR}{project_link}</font>'
         story.append(
             KeepTogether(
                 [
                     bookmark_paragraph(
-                        link(project["name"], project["url"]),
+                        title,
                         styles["project_title"],
                         bookmark_key=f"proj-{index}",
                         bookmark_title=project["name"],
                         bookmark_level=1,
                     ),
-                    paragraph(project["summary"], styles["body"]),
-                    Paragraph(
-                        f"<b>GitHub:</b> {link(short_display_url(project['url']), project['url'])}",
-                        styles["project_url"],
-                    ),
+                    paragraph(project["summary"], styles["project_text"]),
                 ]
             )
         )
 
+    story.append(Spacer(1, 5))
     story.extend(
         section_heading("Education & languages", "sec-education", styles["section"])
     )
-    story.extend(paragraph(BULLET + item, styles["bullet"]) for item in data["education"])
+    story.extend(
+        paragraph(BULLET + item, styles["bullet"]) for item in data["education"]
+    )
     story.append(Spacer(1, 2))
     story.append(
         Paragraph(f"<b>Languages:</b> {escape(data['languages'])}", styles["body"])

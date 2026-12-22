@@ -102,6 +102,40 @@ export const professionalProjectCount = workProjects.reduce(
 
 export const personalProjects = [
   {
+    id: 'video-platform',
+    title: 'Video streaming platform',
+    description:
+      'A Next.js and React front end, GraphQL backend, Socket.IO real-time server with Redis, and AWS CDK infrastructure on ECS and CloudFront.',
+    tags: ['Next.js', 'AWS CDK', 'Real-time'],
+    type: 'personal',
+  },
+  {
+    id: 'ai-workflow-tooling',
+    title: 'AI workflow tooling in Rust',
+    description:
+      'Rust command-line tools that coordinate AI coding agents and enforce safety and quality checks. They include an MCP server and a suite for web validations.',
+    tags: ['Rust', 'AI workflows', 'MCP'],
+    type: 'personal',
+  },
+  {
+    id: 'fleet-alerts',
+    title: 'Fleet alert service',
+    description:
+      'A Python service for AWS Lambda and API Gateway that validates vehicle events and sends emergency alerts, with k6 load tests.',
+    tags: ['Python', 'AWS Lambda', 'Load testing'],
+    type: 'personal',
+    link: 'https://github.com/victorjimenezdev/m2-alerta-flota-python',
+  },
+  {
+    id: 'jira-extractor',
+    title: 'Jira ticket extractor',
+    description:
+      'A JavaScript tool that exports tickets and attachments as structured JSON.',
+    tags: ['JavaScript', 'Jira', 'Automation'],
+    type: 'personal',
+    link: 'https://github.com/victorjimenezdev/jiraextractor',
+  },
+  {
     id: 'project-context-connector',
     title: 'Project Context Connector',
     description:

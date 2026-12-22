@@ -74,14 +74,27 @@ class CVTests(unittest.TestCase):
         self.assertIn("60 professional projects across 11 sectors", self.text)
         self.assertIn("as part of project teams", self.text)
         self.assertIn("13+ years", self.text)
-        for capability in ("CI/CD", "technical SEO", "performance", "security", "accessibility", "integrations", "automation", "leadership"):
+        for capability in (
+            "CI/CD",
+            "technical SEO",
+            "performance",
+            "security",
+            "accessibility",
+            "integrations",
+            "automation",
+            "leadership",
+        ):
             self.assertIn(capability.lower(), self.text.lower())
             self.assertIn(capability.lower(), self.site_text.lower())
         self.assertNotIn("60", self.career["current"]["summary"])
         self.assertEqual(self.text.count(self.career["current"]["employer"]), 1)
-        self.assertEqual(len(self.career["projects"]), 2)
+        self.assertEqual(len(self.career["projects"]), 6)
         for project in self.career["projects"]:
-            self.assertIn(project["url"], self.html)
+            self.assertIn(project["name"], self.text)
+            if "url" in project:
+                self.assertIn(project["url"], self.html)
+            else:
+                self.assertIn("Private repository", project["summary"])
 
     def test_clickable_document_links(self) -> None:
         urls = {
@@ -92,7 +105,7 @@ class CVTests(unittest.TestCase):
         }
         required = {
             *self.career["links"].values(),
-            *(project["url"] for project in self.career["projects"]),
+            *(p["url"] for p in self.career["projects"] if "url" in p),
             f"mailto:{self.career['email']}",
             "https://wa.me/16463913900",
         }
@@ -259,6 +272,8 @@ class CVTests(unittest.TestCase):
 
         self.assertIn("victorjimenezdev.github.io", self.text)
         for project in self.career["projects"]:
+            if "url" not in project:
+                continue
             display_url = project["url"].removeprefix("https://").rstrip("/")
             self.assertIn(display_url, self.text)
         self.assertIn("Page 1 of 2", self.pdf.pages[0].extract_text())

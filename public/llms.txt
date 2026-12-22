@@ -4,12 +4,14 @@
 
 ## About
 
-I build web products end to end, across frontend, backend and release engineering. I have contributed to 60 professional projects across 11 sectors as part of project teams throughout my career. I work across architecture, integrations, CI/CD, technical SEO, performance, security and accessibility.
+I build web applications end to end, across frontend, backend, cloud and release engineering. I have contributed to 60 professional projects across 11 sectors as part of project teams throughout my career. I work across architecture, integrations, CI/CD, technical SEO, performance, security and accessibility. I write Rust tooling for AI-assisted engineering workflows.
 
 ## Expertise
 
-- Web product engineering: React, Next.js, JavaScript, TypeScript, PHP, Node.js and Python
+- Web product engineering: React, Next.js, Gatsby, Angular, JavaScript, TypeScript, PHP, Node.js and Python
+- AI workflow tooling: Rust command-line tools, agent safety and quality checks, and MCP servers
 - Architecture and integrations: GraphQL, REST APIs, migrations, payments, CRM and authentication
+- Cloud: AWS (EC2, ECS, S3, RDS, Lambda, CloudFront, SQS and CDK) and Docker
 - CI/CD: repeatable builds, static analysis, browser verification and cloud releases
 - Performance and technical SEO: profiling, caching, Core Web Vitals, search metadata and structured data
 - Security and accessibility: audits, OAuth, SSO, permission controls, semantic interfaces and keyboard navigation
@@ -32,9 +34,11 @@ Professional work is presented as anonymous sector totals, with team attribution
 - Telecommunications: 3 projects
 - Consumer applications: 2 projects
 
-The portfolio displays 13 entries: 11 professional sector groups and 2 public personal projects. The professional filter shows 11 sectors totaling 60 project contributions; the personal filter shows 2 projects.
+Recent work includes a Next.js and TypeScript operations dashboard and a React and Gatsby booking front end for a hotel group, Python and FastAPI billing APIs, and Playwright test suites.
 
-My public personal projects include Project Context Connector for Drupal and Project Context Connector for WordPress. VictorStack contains my technical writing and automation projects.
+The portfolio displays 17 entries: 11 professional sector groups and 6 personal projects. The professional filter shows 11 sectors totaling 60 project contributions; the personal filter shows 6 projects.
+
+My public personal projects are a Python fleet alert service on AWS Lambda, a Jira ticket extractor in JavaScript, Project Context Connector for Drupal and Project Context Connector for WordPress. Two private builds are a video streaming platform (Next.js, GraphQL, Socket.IO and AWS CDK) and AI workflow tooling in Rust (command-line tools, an MCP server and a suite for web validations). VictorStack contains my technical writing and automation projects.
 
 ## Links
 

@@ -146,6 +146,7 @@ function describeTarget(target, origin) {
     };
   }
   const project = personalProjects.find(({ link }) => {
+    if (!link) return false;
     const destination = new URL(link);
     return (
       destination.origin === url.origin && destination.pathname === url.pathname
