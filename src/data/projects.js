@@ -113,7 +113,7 @@ export const personalProjects = [
     id: 'ai-workflow-tooling',
     title: 'AI workflow tooling in Rust',
     description:
-      'Rust command-line tools that coordinate AI coding agents and enforce safety and quality checks. They include an MCP server and a suite for web validations.',
+      'Rust command-line tools that coordinate AI coding agents, including Claude and ChatGPT, and enforce safety and quality checks. They include an MCP server and a suite for web validations.',
     tags: ['Rust', 'AI workflows', 'MCP'],
     type: 'personal',
   },
