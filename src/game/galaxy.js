@@ -3,12 +3,14 @@
    map is an enhancement: the same facts are in the mission cards below and in
    the noscript fallback. */
 
+import { startSectorMap } from './sector-map.js';
+
 /* Three orbit rings. Angles are spread so labels on neighbouring planets do
    not collide at desktop sizes. */
 const RINGS = [
   { rx: 21, ry: 19, angles: [210, 330, 110] },
-  { rx: 33, ry: 31, angles: [270, 30, 150, 75] },
-  { rx: 43, ry: 41, angles: [345, 190, 235, 120] },
+  { rx: 33, ry: 31, angles: [270, 26, 150, 71] },
+  { rx: 43, ry: 41, angles: [345, 190, 235, 124] },
 ];
 
 /* Every planet uses the palette orange (OKLCH hue of #e87b28). */
@@ -18,12 +20,20 @@ export const HUES = new Array(11).fill(52);
  * @param {object} options
  * @param {Array<{id: string, title: string, description: string, projectCount: number}>} options.sectors
  * @param {number} options.total
+ * @param {{isLight: () => boolean, isPhosphor: () => boolean, reducedMotion: () => boolean}} options.scene
  * @param {(sectorId: string) => void} options.onScan
  * @param {(scanned: number) => void} options.onProgress
  * @param {(sectorId: string) => void} [options.onJump]
  * @returns {{scan: (sectorId: string) => void} | null}
  */
-export function setupGalaxy({ sectors, total, onScan, onProgress, onJump }) {
+export function setupGalaxy({
+  sectors,
+  total,
+  scene,
+  onScan,
+  onProgress,
+  onJump,
+}) {
   const root = document.getElementById('galaxy');
   const list = document.getElementById('galaxy-planets');
   const body = document.getElementById('galaxy-scan-body');
@@ -65,7 +75,6 @@ export function setupGalaxy({ sectors, total, onScan, onProgress, onJump }) {
     const orb = document.createElement('span');
     orb.className = 'planet__orb';
     orb.setAttribute('aria-hidden', 'true');
-    if (sector.projectCount >= 8) orb.classList.add('planet__orb--ringed');
 
     const label = document.createElement('span');
     label.className = 'planet__label';
@@ -178,6 +187,14 @@ export function setupGalaxy({ sectors, total, onScan, onProgress, onJump }) {
   });
 
   root.hidden = false;
+
+  startSectorMap({
+    map: root.querySelector('.galaxy__map'),
+    core: root.querySelector('.galaxy__core'),
+    buttons,
+    projects: sectors.map((sector) => sector.projectCount),
+    ...scene,
+  });
 
   return {
     /** Scans a sector by id without a pointer event (no analytics click). */

@@ -28,6 +28,7 @@ function identityMatches(text, blocked = new Set(identities)) {
   decoded = decoded
     .replace(/\b(?:radial|linear|conic)-gradient\s*\(/g, 'gradient(')
     .replace(/(<\/?)(?:radial|linear)Gradient(?=[\s>])/g, '$1gradient')
+    .replace(/\.create(?:Radial|Linear)Gradient\(/g, '.gradient(')
     .replace(/\\u([0-9a-f]{4})/gi, (_match, hex) =>
       String.fromCharCode(parseInt(hex, 16))
     )
@@ -208,6 +209,11 @@ test('privacy matcher detects encoded, split and compact synthetic identities', 
   assert.deepEqual(identityMatches('Generic CMS project', blocked), []);
   assert.deepEqual(identityMatches('background:radial-gradient(red,blue)'), []);
   assert.deepEqual(identityMatches('<radialGradient id="internal"/>'), []);
+  assert.deepEqual(
+    identityMatches('pen.createRadialGradient(0,0,1,0,0,2)'),
+    []
+  );
+  assert.equal(identityMatches('create Radial Gradient').length, 1);
 });
 
 test('the shipped build and public filenames contain no known professional-client identities', () => {

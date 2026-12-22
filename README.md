@@ -33,6 +33,8 @@ For browser verification, install the Playwright browsers with `npx playwright i
 
 Set `PORTFOLIO_BROWSER=firefox` or `PORTFOLIO_BROWSER=webkit` to run the same viewport and interaction matrix in those engines. Current project-presentation evidence is stored under `evidence/projects-chromium`, `evidence/projects-firefox` and `evidence/projects-webkit`.
 
+Run `npm run test:planets:browser` for the home globe and the project map. It needs a real GPU, because the site gives emulated WebGL the 2D globe instead.
+
 Set `PORTFOLIO_URL` to test a deployed site and `PORTFOLIO_EVIDENCE_DIR` to keep its captures separate from local verification.
 
 The root `design-evidence.json` and `local-design-evidence.json` describe the earlier redesign. The preceding CV refresh results are in `evidence/browser/verification.json`, with additional checks in `evidence/browser/additional-checks.json` and PDF page renders in `evidence/pdf`.
