@@ -33,7 +33,7 @@ const SOURCES = {
   },
   rustTooling: {
     from: 'Personal project: AI workflow tooling in Rust',
-    text: 'Rust command-line tools that coordinate AI coding agents and enforce safety and quality checks. They include an MCP server and a suite for web validations.',
+    text: 'Rust command-line tools that coordinate AI coding agents, including Claude and ChatGPT, and enforce safety and quality checks. They include an MCP server and a suite for web validations.',
   },
   performance: {
     from: 'Core expertise: Performance',
