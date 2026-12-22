@@ -134,8 +134,10 @@
     --surface-1: color-mix(in srgb, var(--cream) 60%, white);
     --surface-2: color-mix(in srgb, var(--orange) 10%, var(--cream));
     --surface-3: color-mix(in srgb, var(--navy) 10%, var(--cream));
-    --glass: oklch(from var(--cream) l c h / 0.86);
-    --glass-strong: oklch(from var(--cream) l c h / 0.94);
+    /* Never use oklch(from var(--cream) l c h): cream has so little chroma that
+       Chrome drops its hue and paints it pink. */
+    --glass: color-mix(in srgb, var(--cream) 86%, transparent);
+    --glass-strong: color-mix(in srgb, var(--cream) 94%, transparent);
 
     --text-1: var(--navy-deep);
     --text-2: var(--navy);
@@ -199,8 +201,8 @@
     --glass-strong: oklch(from var(--navy) l c h / 0.95);
 
     --text-1: var(--cream);
-    --text-2: oklch(from var(--cream) l c h / 0.88);
-    --text-3: oklch(from var(--cream) l c h / 0.8);
+    --text-2: color-mix(in srgb, var(--cream) 88%, transparent);
+    --text-3: color-mix(in srgb, var(--cream) 80%, transparent);
 
     --brand: var(--cream);
     --brand-strong: var(--cream);
@@ -221,8 +223,8 @@
     --selected: var(--cream);
     --on-selected: var(--navy-deep);
 
-    --border: oklch(from var(--cream) l c h / 0.2);
-    --border-strong: oklch(from var(--cream) l c h / 0.48);
+    --border: color-mix(in srgb, var(--cream) 20%, transparent);
+    --border-strong: color-mix(in srgb, var(--cream) 48%, transparent);
 
     --shadow-1: 0 1px 2px oklch(from var(--navy-deep) l c h / 0.5);
     --shadow-2:
@@ -248,8 +250,8 @@
     --glass: oklch(from var(--navy-deep) l c h / 0.86);
     --glass-strong: oklch(from var(--navy-deep) l c h / 0.95);
     --text-1: var(--cream);
-    --text-2: oklch(from var(--cream) l c h / 0.88);
-    --text-3: oklch(from var(--cream) l c h / 0.8);
+    --text-2: color-mix(in srgb, var(--cream) 88%, transparent);
+    --text-3: color-mix(in srgb, var(--cream) 80%, transparent);
     --brand: var(--cream);
     --brand-strong: var(--cream);
     --brand-soft: color-mix(in srgb, var(--orange) 24%, var(--navy-deep));
@@ -3333,7 +3335,7 @@
     block-size: 30%;
     background: linear-gradient(
       transparent,
-      oklch(from var(--cream) l c h / 0.55),
+      color-mix(in srgb, var(--cream) 55%, transparent),
       transparent
     );
     translate: 0 -120%;
@@ -3840,10 +3842,10 @@
   .boss {
     color-scheme: dark;
     --text-1: var(--cream);
-    --text-2: oklch(from var(--cream) l c h / 0.86);
+    --text-2: color-mix(in srgb, var(--cream) 86%, transparent);
     --glass-strong: oklch(from var(--navy-deep) l c h / 0.9);
-    --border-strong: oklch(from var(--cream) l c h / 0.45);
-    --border: oklch(from var(--cream) l c h / 0.18);
+    --border-strong: color-mix(in srgb, var(--cream) 45%, transparent);
+    --border: color-mix(in srgb, var(--cream) 18%, transparent);
     --brand: var(--cream);
     --brand-strong: var(--cream);
     --on-brand: var(--navy-deep);
@@ -4092,7 +4094,7 @@
   }
 
   .techtree__tab[aria-selected='true'] .techtree__count {
-    background: oklch(from var(--on-selected) l c h / 0.16);
+    background: color-mix(in srgb, var(--on-selected) 16%, transparent);
     color: inherit;
   }
 
