@@ -192,6 +192,12 @@ function setupMarquee() {
 
 /* ---------------------------------------------------------------- work -- */
 
+/** Label above a card: sector work, public code or a private build. */
+function cardKicker(project) {
+  if (project.type !== 'personal') return 'Web engineering';
+  return project.link ? 'Public code' : 'Private build';
+}
+
 function buildWorkCard(project, template) {
   const node = template.content.firstElementChild.cloneNode(true);
   const title = node.querySelector('.work-card__title');
@@ -199,7 +205,7 @@ function buildWorkCard(project, template) {
   const tags = node.querySelector('.tags');
   const personal = project.type === 'personal';
 
-  if (personal) {
+  if (project.link) {
     const link = document.createElement('a');
     link.textContent = project.title;
     link.href = project.link;
@@ -215,9 +221,7 @@ function buildWorkCard(project, template) {
   node.querySelector('.work-card__kind').textContent = personal
     ? 'Personal project'
     : 'Team contribution';
-  node.querySelector('.work-card__kicker').textContent = personal
-    ? 'Open source'
-    : 'Web engineering';
+  node.querySelector('.work-card__kicker').textContent = cardKicker(project);
   node.querySelector('.work-card__platform').textContent = personal
     ? project.tags[0]
     : `${project.projectCount} projects`;
@@ -229,7 +233,7 @@ function buildWorkCard(project, template) {
   const share = node.querySelector('.work-card__share');
   if (personal) {
     share.remove();
-    node.querySelector('.work-card__repo').hidden = false;
+    node.querySelector('.work-card__repo').hidden = !project.link;
   } else {
     share.style.setProperty('--share', String(project.projectCount / maxCount));
     const locate = node.querySelector('.work-card__locate');
@@ -320,7 +324,7 @@ function setupWork() {
 
     if (status) {
       const professionalSummary = `${professionalProjectCount} professional project contributions across ${workProjects.length} sectors, delivered with project teams`;
-      const personalSummary = `${personalProjects.length} public personal projects`;
+      const personalSummary = `${personalProjects.length} personal projects`;
       const summary =
         value === 'professional'
           ? professionalSummary

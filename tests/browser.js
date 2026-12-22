@@ -251,7 +251,7 @@ try {
         '#work-grid [data-project-type="personal"] a[href^="https://github.com/"]'
       )
       .count(),
-    2
+    4
   );
   await page.locator('#filter-all').focus();
   await page.keyboard.press('ArrowRight');
@@ -263,8 +263,8 @@ try {
 
   for (const [filter, count] of [
     ['professional', 11],
-    ['personal', 2],
-    ['all', 13],
+    ['personal', 6],
+    ['all', 17],
   ]) {
     await page.locator(`label[for="filter-${filter}"]`).click();
     assert.equal(
@@ -273,7 +273,7 @@ try {
     );
     assert.equal(
       await page.locator('#work-status').textContent(),
-      `Showing ${count} of 13 portfolio entries. ${filter === 'professional' ? '60 professional project contributions across 11 sectors, delivered with project teams' : filter === 'personal' ? '2 public personal projects' : '60 professional project contributions across 11 sectors, delivered with project teams; 2 public personal projects'}.`
+      `Showing ${count} of 17 portfolio entries. ${filter === 'professional' ? '60 professional project contributions across 11 sectors, delivered with project teams' : filter === 'personal' ? '6 personal projects' : '60 professional project contributions across 11 sectors, delivered with project teams; 6 personal projects'}.`
     );
     assert.equal(await page.locator(`#filter-${filter}`).isChecked(), true);
     const visibleProfessionalCount = await page
@@ -286,9 +286,9 @@ try {
   await page.locator('#filter-all').focus();
   for (const [key, filter, count] of [
     ['ArrowRight', 'professional', 11],
-    ['ArrowRight', 'personal', 2],
+    ['ArrowRight', 'personal', 6],
     ['ArrowLeft', 'professional', 11],
-    ['ArrowLeft', 'all', 13],
+    ['ArrowLeft', 'all', 17],
   ]) {
     await page.keyboard.press(key);
     assert.equal(await page.locator(`#filter-${filter}`).isChecked(), true);
@@ -520,7 +520,7 @@ try {
   assert.ok(await staticPage.locator('.hero__actions a[download]').isVisible());
   assert.ok(await staticPage.locator('.work-fallback').isVisible());
   assert.equal(await staticPage.locator('#work-controls').isVisible(), false);
-  assert.equal(await staticPage.locator('.work-fallback a').count(), 2);
+  assert.equal(await staticPage.locator('.work-fallback a').count(), 4);
   const sectorLabels = await staticPage
     .locator('.professional-sector-counts li')
     .allTextContents();

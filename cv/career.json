@@ -1,8 +1,8 @@
 {
-  "updated": "October 2026",
+  "updated": "December 2026",
   "name": "Victor Jimenez",
   "headline": "Senior Product Engineer",
-  "specialty": "Web products | Front-end & APIs | CMS platforms",
+  "specialty": "Web applications | Front end & APIs | Cloud | CMS platforms",
   "location": "Bogotá, Colombia",
   "languages": "English and Spanish",
   "experience": "13+ years",
@@ -15,29 +15,32 @@
     "GitHub": "https://github.com/victorjimenezdev",
     "Automation & writing": "https://github.com/victorstack-ai"
   },
-  "profile": "I am a product engineer with 13+ years in web engineering and technical leadership. I build React and Next.js interfaces, APIs, and Drupal and WordPress platforms. I have contributed to 60 professional projects across 11 sectors as part of project teams.",
+  "profile": "I am a product engineer with 13+ years in web engineering and technical leadership. I build web applications end to end: React and Next.js interfaces, Node.js, Python and PHP services, GraphQL and REST APIs, and AWS infrastructure. I write Rust tooling for AI-assisted engineering workflows and lead Drupal and WordPress platforms. I have contributed to 60 professional projects across 11 sectors as part of project teams.",
   "shared_skills": [
-    "Drupal",
-    "WordPress",
     "React",
     "Next.js",
+    "TypeScript",
+    "Node.js",
     "Python",
+    "Rust",
     "GraphQL",
     "REST APIs",
     "AWS",
+    "Docker",
+    "Drupal",
+    "WordPress",
     "Pantheon",
     "Acquia",
-    "WP Engine",
-    "Docker"
+    "WP Engine"
   ],
   "skills": [
     {
       "label": "Engineering",
-      "text": "React, Next.js, JavaScript, TypeScript, HTML, CSS, PHP, Node.js, Python, GraphQL and REST APIs."
+      "text": "React, Next.js, Gatsby, Angular, TypeScript, JavaScript, HTML, CSS, Node.js, Express, Python, FastAPI, PHP, Rust, GraphQL and REST APIs."
     },
     {
       "label": "Delivery & automation",
-      "text": "CI/CD, GitHub, GitLab, Bitbucket, Docker, Lando, PHPCS, PHPStan, SonarQube, Playwright and browser extensions."
+      "text": "CI/CD, GitHub, GitLab, Bitbucket, Docker, Lando, PHPCS, PHPStan, SonarQube, Playwright, Vitest, Jest and browser extensions."
     },
     {
       "label": "Performance & SEO",
@@ -45,11 +48,11 @@
     },
     {
       "label": "Security & accessibility",
-      "text": "OAuth, SSO, security audits and remediation, semantic interfaces, accessible keyboard navigation and WCAG."
+      "text": "OAuth, SSO, security audits and remediation, consent testing, semantic interfaces, accessible keyboard navigation and WCAG."
     },
     {
       "label": "Architecture & cloud",
-      "text": "API integrations, migrations, AWS (EC2, S3, RDS, Lambda, CloudFront, SQS), technical planning, code reviews and mentorship."
+      "text": "API integrations, migrations, AWS (EC2, ECS, S3, RDS, Lambda, CloudFront, SQS, CDK), PostgreSQL, MySQL, WebSockets, technical planning, code reviews and mentorship."
     },
     {
       "label": "Platform specialties",
@@ -62,14 +65,16 @@
     "dates": "June 2023 - Present",
     "summary": "I lead international web delivery across development finance, media, hospitality and cloud communications. I plan architecture, implement features, review code, mentor developers and verify releases.",
     "bullets": [
+      "Build features for a Next.js and TypeScript operations dashboard at a hotel group: grouped alert views, KPI health cards, inline assignment and notes.",
+      "Improve the group's React and Gatsby booking front end: checkout state, safer redirects and cross-origin messages, and static-analysis security fixes.",
+      "Develop decoupled React and Next.js interfaces backed by GraphQL and REST APIs; integrate S3/CDN media and sitemap delivery.",
+      "Built Python/FastAPI billing-summary APIs with payment-status logic, access checks and regression tests for subscription lifecycle states.",
+      "Write Playwright suites for navigation, forms and regional cookie consent; run Jest in CI and migrate Storybook to Vite.",
       "Build Drupal platforms for a multilateral development bank, streaming-service marketing sites and microsites, and a hotel chain's booking platform.",
-      "Implement multilingual publishing, URL aliases, revisions, country availability and per-language previews.",
-      "Improve bulk republishing, job-status monitoring and Drush automation; upgrade Drupal and dependencies and remediate security issues.",
-      "Integrate S3/CDN media and sitemap delivery; develop decoupled React and Next.js interfaces backed by GraphQL and REST APIs.",
+      "Implement multilingual publishing, URL aliases, revisions, country availability and per-language previews; improve bulk republishing, job-status monitoring and Drush automation.",
       "Build Drupal components with Twig and Storybook, Marketo forms, multilingual navigation, caching and Pantheon releases for cloud communications.",
-      "Profile performance with New Relic and implement Redis, Varnish and CDN caching.",
-      "Build CI/CD pipelines; add DDEV PHPUnit commands and GitHub Actions checks to a Drupal demo.",
-      "Built Python/FastAPI billing-summary APIs with payment-status logic, access checks and regression tests for subscription lifecycle states."
+      "Upgrade Drupal and dependencies, remediate security issues, profile with New Relic and implement Redis, Varnish and CDN caching.",
+      "Build CI/CD pipelines; add DDEV PHPUnit commands and GitHub Actions checks to a Drupal demo."
     ]
   },
   "earlier": [
@@ -77,25 +82,25 @@
       "employer": "Ilumno",
       "role": "Tech Lead",
       "dates": "January 2020 - June 2023",
-      "summary": "Led legacy-to-microservices migrations and React/Drupal JSON:API delivery. Built Redis, Varnish and CloudFront caching, automated AWS infrastructure, and mentored developers."
+      "summary": "Led legacy-to-microservices migrations and React/Drupal JSON:API delivery. Built Redis, Varnish and CloudFront caching, automated AWS infrastructure with Lambda, CloudFormation and SQS, reviewed code and mentored developers."
     },
     {
       "employer": "Legis",
       "role": "Tech Lead Consultant",
       "dates": "July 2021 - April 2023",
-      "summary": "Delivered enterprise Drupal migrations, standardized Composer and Drush workflows, and improved GitLab CI/Jenkins deployments and AWS integrations."
+      "summary": "Delivered enterprise Drupal migrations, standardized Composer and Drush workflows, introduced Docker-based local environments, and improved GitLab CI/Jenkins deployments and AWS integrations."
     },
     {
       "employer": "Bits Americas",
       "role": "Full Stack Developer",
       "dates": "January 2018 - July 2021",
-      "summary": "Developed LATAM telecom bill-payment portals with CyberSource, Drupal and Angular, plus APIs for analytics and personalization. Supported headless Drupal with Angular/React and Acquia/Pantheon hosting."
+      "summary": "Developed LATAM telecom bill-payment portals with CyberSource, Drupal and Angular, plus REST APIs for analytics and personalization with Segment and Braze. Supported headless Drupal with Angular/React and Acquia/Pantheon hosting."
     },
     {
       "employer": "Velaio",
       "role": "Tech Lead",
       "dates": "January 2015 - January 2018",
-      "summary": "Built custom Drupal modules, themes and CRM integrations. Conducted performance and security audits for high-traffic platforms."
+      "summary": "Built custom Drupal modules, themes and CRM integrations. Conducted performance and security audits and managed deployments for high-traffic platforms."
     },
     {
       "employer": "Skena",
@@ -105,6 +110,24 @@
     }
   ],
   "projects": [
+    {
+      "name": "Video streaming platform",
+      "summary": "Next.js and React front end, GraphQL backend, Socket.IO real-time server with Redis, and AWS CDK infrastructure on ECS and CloudFront. Private repository."
+    },
+    {
+      "name": "AI workflow tooling in Rust",
+      "summary": "Rust command-line tools that coordinate AI coding agents and enforce safety and quality checks. They include an MCP server and a suite for web validations. Private repository."
+    },
+    {
+      "name": "Fleet alert service",
+      "url": "https://github.com/victorjimenezdev/m2-alerta-flota-python",
+      "summary": "Python service for AWS Lambda and API Gateway that validates vehicle events and sends emergency alerts, with k6 load tests."
+    },
+    {
+      "name": "Jira ticket extractor",
+      "url": "https://github.com/victorjimenezdev/jiraextractor",
+      "summary": "JavaScript tool that exports tickets and attachments as structured JSON."
+    },
     {
       "name": "Project Context Connector",
       "url": "https://github.com/victorjimenezdev/project_context_connector",
@@ -117,6 +140,7 @@
     }
   ],
   "education": [
+    "Diploma in Software Architecture and Cloud Computing | Pontificia Universidad Javeriana Cali | In progress",
     "B.S., Information Systems Engineering | UNAD, Colombia | 2020-2024",
     "Associate degree in Information Systems | Universidad del Valle | 2009-2012",
     "English C1 Program | EC English School, Brighton, UK"

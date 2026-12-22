@@ -5,7 +5,35 @@
 const SOURCES = {
   engineering: {
     from: 'Core expertise: Web product engineering',
-    text: 'Frontend and backend development with React, Next.js, PHP, Node.js and Python. Maintainable applications and API-driven interfaces.',
+    text: 'Frontend and backend development with React, Next.js, TypeScript, PHP, Node.js and Python. Dashboards, booking front ends, payment portals and API-driven applications.',
+  },
+  dashboard: {
+    from: 'Experience: Web Tech Lead Developer',
+    text: 'Next.js and TypeScript operations dashboard for a hotel group: grouped alert views, KPI health cards, inline assignment and notes.',
+  },
+  booking: {
+    from: 'Experience: Web Tech Lead Developer',
+    text: 'React and Gatsby booking front end: checkout state, safer redirects and cross-origin messages, and static-analysis security fixes.',
+  },
+  billing: {
+    from: 'Experience: Web Tech Lead Developer',
+    text: 'Python and FastAPI billing-summary APIs with payment-status logic, access checks and regression tests for subscription lifecycle states.',
+  },
+  testing: {
+    from: 'Experience: Web Tech Lead Developer',
+    text: 'Playwright suites for navigation, forms and regional cookie consent. Jest in CI and a Storybook migration to Vite.',
+  },
+  payments: {
+    from: 'Experience: Earlier experience',
+    text: 'Developed LATAM telecom bill-payment portals with CyberSource, Drupal and Angular, plus CRM and analytics integrations.',
+  },
+  videoPlatform: {
+    from: 'Personal project: Video streaming platform',
+    text: 'A Next.js and React front end, GraphQL backend, Socket.IO real-time server with Redis, and AWS CDK infrastructure on ECS and CloudFront.',
+  },
+  rustTooling: {
+    from: 'Personal project: AI workflow tooling in Rust',
+    text: 'Rust command-line tools that coordinate AI coding agents and enforce safety and quality checks. They include an MCP server and a suite for web validations.',
   },
   performance: {
     from: 'Core expertise: Performance',
@@ -83,6 +111,16 @@ const TOOL_SOURCE = {
   'Next.js': 'decoupled',
   GraphQL: 'decoupled',
   'REST APIs': 'decoupled',
+  TypeScript: 'dashboard',
+  Gatsby: 'booking',
+  Angular: 'payments',
+  FastAPI: 'billing',
+  Express: 'videoPlatform',
+  Rust: 'rustTooling',
+  Playwright: 'testing',
+  Jest: 'testing',
+  Vitest: 'videoPlatform',
+  'Consent testing': 'testing',
   GitHub: 'pipelines',
   'Browser extensions': 'ai',
   'Technical SEO': 'seo',
@@ -97,6 +135,9 @@ const TOOL_SOURCE = {
   Lambda: 'cloud',
   CloudFront: 'republishing',
   SQS: 'cloud',
+  ECS: 'videoPlatform',
+  'AWS CDK': 'videoPlatform',
+  WebSockets: 'videoPlatform',
   'Technical planning': 'mentoring',
   'Code reviews': 'mentoring',
   Mentorship: 'mentoring',
