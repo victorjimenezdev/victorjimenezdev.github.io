@@ -10,7 +10,9 @@ import {
   agentBlogIndexLink,
   resolveWriting,
 } from './writing.js';
+import { forcedColours } from './game/relief.js';
 import { startSky } from './game/sky.js';
+import { startSoftGlobe } from './game/soft-globe.js';
 import { createAudio } from './game/audio.js';
 import { createAchievements, goToTarget } from './game/achievements.js';
 import { setupBoss } from './game/boss.js';
@@ -514,16 +516,38 @@ function setupGame() {
   });
 
   const canvas = document.getElementById('sky');
+  const planet = document.getElementById('hero-planet');
+  const handle = document.querySelector('.hero__grab');
+  const scene = {
+    isLight: () => resolvedTheme() === 'light',
+    isPhosphor: () => root.dataset.mode === 'phosphor',
+    reducedMotion: prefersReducedMotion,
+  };
+  /* Without WebGL the globe moves to a 2D canvas, so it never stands still. */
+  let soft = null;
+  const showSky = (ready) => {
+    if (ready) {
+      soft?.stop();
+      soft = null;
+      root.dataset.sky = 'webgl';
+      return;
+    }
+    if (planet && !soft && !forcedColours()) {
+      soft = startSoftGlobe({ planet, handle, ...scene });
+    }
+    if (soft) root.dataset.sky = 'canvas';
+    else delete root.dataset.sky;
+  };
   const sky = canvas
     ? startSky({
         canvas,
-        planet: document.getElementById('hero-planet'),
-        isLight: () => resolvedTheme() === 'light',
-        isPhosphor: () => root.dataset.mode === 'phosphor',
-        reducedMotion: prefersReducedMotion,
+        planet,
+        handle,
+        onReady: showSky,
+        ...scene,
       })
     : null;
-  if (sky) root.dataset.sky = 'webgl';
+  if (!sky) showSky(false);
 
   setupPopover(trophyToggle, trophies);
   trophyToggle.hidden = false;
@@ -611,6 +635,7 @@ function setupGame() {
   const galaxy = setupGalaxy({
     sectors: workProjects,
     total: professionalProjectCount,
+    scene,
     onScan(sectorId) {
       audio.play('scan');
       achievements.unlock('first-contact');
@@ -655,7 +680,7 @@ function setupGame() {
 function greetDevelopers() {
   // eslint-disable-next-line no-console
   console.log(
-    '%cVJ%c Player two detected. The source is plain HTML, CSS and one hand-written WebGL shader. Try the Konami code.',
+    '%cVJ%c Player two detected. The source is plain HTML, CSS and hand-written WebGL shaders. Spin the globe, then try the Konami code.',
     'background:#1b304b;color:#f6f2e7;font-weight:700;padding:2px 6px;border-radius:4px',
     'color:inherit'
   );

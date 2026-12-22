@@ -1063,23 +1063,63 @@
     );
   }
 
-  /* Without the WebGL sky, the placeholder draws a CSS planet itself. */
-  :root:not([data-sky='webgl']) .hero__planet::before {
+  /* Until a canvas takes over, and with forced colours or no scripts, the
+     placeholder draws a still globe: dark glass with engraved lines. */
+  :root:not([data-sky]) .hero__planet::before {
     content: '';
     position: absolute;
-    inset: 19%;
+    inset: 20%;
     border-radius: 50%;
     background:
-      radial-gradient(circle at 32% 28%, var(--cream), transparent 32%),
-      repeating-linear-gradient(
-        -18deg,
-        var(--navy) 0 8%,
-        var(--orange) 8% 13%,
-        var(--navy-deep) 13% 20%
+      radial-gradient(
+        circle at 32% 28%,
+        color-mix(in srgb, var(--cream) 30%, transparent),
+        transparent 58%
+      ),
+      repeating-radial-gradient(
+        circle at 78% 72%,
+        transparent 0 1.4rem,
+        oklch(from var(--orange) l c h / 0.4) 1.4rem calc(1.4rem + 1px)
       );
-    box-shadow:
-      inset -2.5rem -1.5rem 4rem oklch(from var(--navy-deep) l c h / 0.85),
-      0 0 4rem oklch(from var(--orange) l c h / 0.45);
+    background-color: var(--navy-deep);
+    box-shadow: 0 0 3rem color-mix(in srgb, var(--cream) 15%, transparent);
+  }
+
+  .hero__soft {
+    position: absolute;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+  }
+
+  /* A canvas draws its own moving satellites and their paths. */
+  :root[data-sky] .reticle {
+    display: none;
+  }
+
+  /* The disc that turns the globe. Only it limits touch panning, so zoomed
+     visitors can still pan sideways from the text. */
+  .hero__grab {
+    display: none;
+  }
+
+  :root[data-sky] .hero__grab {
+    display: block;
+    position: absolute;
+    inset: 21.5%;
+    border-radius: 50%;
+    pointer-events: auto;
+    touch-action: pan-y pinch-zoom;
+    cursor: grab;
+
+    &[data-held] {
+      cursor: grabbing;
+    }
+  }
+
+  /* The label belongs to the city marker, which only a canvas draws. */
+  :root:not([data-sky]) .hero__home {
+    display: none;
   }
 
   .hero__coords {
@@ -1093,9 +1133,53 @@
     color: var(--text-3);
   }
 
-  .hero__coords--alt {
-    inset-block: 6% auto;
-    inset-inline: auto 8%;
+  @media (width < 62rem) {
+    .hero__coords:not(.hero__home) {
+      inset-block: 0 auto;
+    }
+
+    /* The circle leaves the top and bottom edges to the two labels. */
+    .reticle--outer {
+      inset: 10%;
+    }
+
+    .reticle--inner {
+      inset: 16%;
+    }
+  }
+
+  .hero__home {
+    inset-block: auto 0;
+    inset-inline: auto 0;
+  }
+
+  @media (width >= 62rem) {
+    .hero__home {
+      inset-block: 1% auto;
+      inset-inline: auto 8%;
+    }
+  }
+
+  /* The hairline from the label to the city; the sky renderer places it. */
+  .hero__leader {
+    display: none;
+  }
+
+  :root[data-sky] .hero__leader {
+    display: block;
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-start: 0;
+    block-size: 1px;
+    opacity: 0;
+    transform-origin: 0 50%;
+    /* A pale casing keeps the line legible over the night side. */
+    box-shadow: 0 0 0 1px color-mix(in srgb, var(--surface-0) 45%, transparent);
+    background: linear-gradient(
+      to right,
+      color-mix(in oklch, var(--text-3) 55%, transparent),
+      var(--text-1)
+    );
   }
 
   @media (prefers-reduced-motion: no-preference) {
@@ -1119,6 +1203,12 @@
     display: grid;
     gap: var(--space-s);
     justify-items: start;
+    /* Its empty side lies over the globe, which can be dragged. */
+    pointer-events: none;
+  }
+
+  .hero__inner > * {
+    pointer-events: auto;
   }
 
   .hero__inner > * {
@@ -1846,30 +1936,23 @@
     inline-size: calc(1.4rem + var(--size) * 1rem);
     aspect-ratio: 1;
     border-radius: 50%;
-    background:
-      radial-gradient(circle at 32% 28%, var(--cream) 0, transparent 30%),
-      repeating-linear-gradient(
-        -20deg,
-        var(--orange) 0 12%,
-        var(--navy) 12% 20%,
-        var(--cream) 20% 27%
-      );
-    background-size:
-      100% 100%,
-      220% 100%;
-    box-shadow:
-      inset -0.5rem -0.4rem 0.9rem oklch(from var(--navy-deep) l c h / 0.85),
-      0 0 1rem oklch(from var(--orange) l c h / 0.5);
+    /* Shown without WebGL2: a dark world with a lit edge until it is scanned. */
+    background: radial-gradient(
+      circle at 24% 20%,
+      var(--navy) 58%,
+      var(--orange) 84%,
+      var(--cream)
+    );
+    box-shadow: 0 0 1rem oklch(from var(--orange) l c h / 0.4);
   }
 
-  .planet__orb--ringed::after {
-    content: '';
-    position: absolute;
-    inset: 32% -32%;
-    border-radius: 50%;
-    border: 2px solid oklch(from var(--orange) l c h / 0.8);
-    border-block-start-color: transparent;
-    rotate: -18deg;
+  .planet[data-scanned='true'] .planet__orb {
+    background: radial-gradient(
+      circle at 32% 28%,
+      var(--cream),
+      var(--orange) 40%,
+      var(--navy) 88%
+    );
   }
 
   .planet[data-scanned='true'] .planet__orb::before {
@@ -1897,22 +1980,13 @@
     font-weight: 700;
   }
 
-  @media (prefers-reduced-motion: no-preference) {
-    .planet__orb {
-      animation: planet-spin 14s linear infinite;
-      animation-delay: var(--delay);
-    }
-
-    .planet[data-scanned='true'] .planet__orb::before {
-      animation: spin 9s linear infinite;
-    }
+  .planet[aria-pressed='true'] .planet__orb::before {
+    display: none;
   }
 
-  @keyframes planet-spin {
-    to {
-      background-position:
-        0 0,
-        -220% 0;
+  @media (prefers-reduced-motion: no-preference) {
+    .planet[data-scanned='true'] .planet__orb::before {
+      animation: spin 9s linear infinite;
     }
   }
 
@@ -1920,6 +1994,8 @@
   @media (width >= 48rem) {
     .galaxy__map {
       aspect-ratio: 16 / 11;
+      /* A taller scan panel stretches the row; it must not widen the map. */
+      inline-size: 100%;
       padding: 0;
       overflow: hidden;
     }
@@ -1934,8 +2010,8 @@
       inset-inline-start: 50%;
       translate: -50% -50%;
       border-radius: 50%;
-      border: 1px dashed
-        color-mix(in oklch, var(--border-strong) 80%, transparent);
+      border: 1px solid
+        color-mix(in oklch, var(--border-strong) 38%, transparent);
     }
 
     .galaxy__orbits span:nth-child(1) {
@@ -1968,8 +2044,7 @@
         circle at 40% 35%,
         var(--cream),
         color-mix(in srgb, var(--orange) 55%, var(--cream)) 35%,
-        var(--orange) 70%,
-        transparent 72%
+        var(--orange) 80%
       );
       box-shadow: 0 0 4rem oklch(from var(--orange) l c h / 0.55);
       color: var(--navy-deep);
@@ -5025,6 +5100,70 @@
       inset-inline-end: 0;
       translate: 0 0;
       text-align: end;
+    }
+  }
+}
+
+/* Worlds canvas ---------------------------------------------------------- */
+@layer components {
+  .galaxy__worlds {
+    position: absolute;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+    pointer-events: none;
+    /* Phone rows are opaque cards, so the worlds paint over them. */
+    z-index: 1;
+  }
+
+  @media (width >= 48rem) {
+    .galaxy__worlds {
+      z-index: auto;
+    }
+  }
+
+  /* The circling lights need room beside the sector name in phone rows. */
+  @media (width < 48rem) {
+    .galaxy__map[data-worlds] .planet {
+      gap: var(--space-s);
+      padding-inline-start: var(--space-s);
+    }
+  }
+
+  .galaxy__map:not([data-worlds]) .galaxy__worlds {
+    display: none;
+  }
+
+  /* While the canvas paints, each orb is only a measured, focusable place. */
+  .galaxy__map[data-worlds] {
+    & .planet__orb,
+    & .galaxy__core {
+      background: none;
+      box-shadow: none;
+      animation: none;
+    }
+
+    & .galaxy__core {
+      color: var(--cream);
+      text-shadow: 0 0 0.6rem var(--navy-deep);
+    }
+
+    & .planet__orb::before {
+      display: none;
+    }
+
+    & .planet-slot {
+      animation: none;
+    }
+
+    & .planet:hover {
+      scale: 1;
+    }
+
+    & .planet[data-scanned='true'] .planet__count {
+      border-color: var(--orange);
+      background: var(--orange);
+      color: var(--navy-deep);
     }
   }
 }
