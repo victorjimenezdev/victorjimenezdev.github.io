@@ -103,7 +103,7 @@ test('professional sectors preserve the full documented project inventory withou
     );
     assert.equal(
       matched.length,
-      { all: 17, professional: 11, personal: 6 }[filter]
+      { all: 18, professional: 11, personal: 7 }[filter]
     );
   }
   for (const project of personalProjects) {
@@ -111,7 +111,7 @@ test('professional sectors preserve the full documented project inventory withou
     if (project.link)
       assert.equal(new URL(project.link).hostname, 'github.com');
   }
-  assert.equal(personalProjects.filter((p) => p.link).length, 4);
+  assert.equal(personalProjects.filter((p) => p.link).length, 5);
 });
 
 test('website positioning and metadata emphasize transferable engineering skills', () => {

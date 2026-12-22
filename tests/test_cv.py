@@ -88,7 +88,7 @@ class CVTests(unittest.TestCase):
             self.assertIn(capability.lower(), self.site_text.lower())
         self.assertNotIn("60", self.career["current"]["summary"])
         self.assertEqual(self.text.count(self.career["current"]["employer"]), 1)
-        self.assertEqual(len(self.career["projects"]), 6)
+        self.assertEqual(len(self.career["projects"]), 7)
         for project in self.career["projects"]:
             self.assertIn(project["name"], self.text)
             if "url" in project:

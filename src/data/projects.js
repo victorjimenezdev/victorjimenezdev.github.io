@@ -127,6 +127,15 @@ export const personalProjects = [
     link: 'https://github.com/victorjimenezdev/m3-arquitecturas-resilientes',
   },
   {
+    id: 'fleet-alerts',
+    title: 'Fleet alert service',
+    description:
+      'A diploma project: a Python service for AWS Lambda and API Gateway that validates vehicle events and sends emergency alerts, with k6 load tests.',
+    tags: ['Python', 'AWS Lambda', 'Load testing'],
+    type: 'personal',
+    link: 'https://github.com/victorjimenezdev/m2-alerta-flota-python',
+  },
+  {
     id: 'jira-extractor',
     title: 'Jira ticket extractor',
     description:

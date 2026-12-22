@@ -1,13 +1,15 @@
 import assert from 'node:assert/strict';
 import { mkdirSync, writeFileSync } from 'node:fs';
-import { chromium } from 'playwright';
+import { chromium, firefox, webkit } from 'playwright';
 
 const base = process.env.PORTFOLIO_URL || 'http://127.0.0.1:4338';
 assert.ok(
   ['localhost', '127.0.0.1', '[::1]'].includes(new URL(base).hostname),
   'analytics acceptance runs only on loopback'
 );
-const browser = await chromium.launch();
+const engines = { chromium, firefox, webkit };
+const browser =
+  await engines[process.env.PORTFOLIO_BROWSER || 'chromium'].launch();
 const results = [];
 try {
   for (const initialConsent of [null, 'denied']) {
@@ -90,17 +92,10 @@ try {
     await page.locator('#work-grid a').first().click();
     await page.locator('#work-grid a').first().click();
     const projects = await values();
-    assert.equal(projects.length, 6);
+    assert.equal(projects.length, 9);
     assert.deepEqual(
       projects.map((p) => p.parameters.placement),
-      [
-        'profile',
-        'profile',
-        'project_card',
-        'project_card',
-        'project_card',
-        'project_card',
-      ]
+      ['profile', 'profile', ...Array(7).fill('project_card')]
     );
     assert.ok(
       projects.every(
@@ -226,7 +221,7 @@ try {
     results.push({
       initialConsent,
       CVPlacements: ['hero', 'profile', 'experience', 'boss'],
-      sourceClicks: 6,
+      sourceClicks: projects.length,
       nestedDetailClicks: 2,
       contactChannels: 3,
       featuredLinks: 2,
