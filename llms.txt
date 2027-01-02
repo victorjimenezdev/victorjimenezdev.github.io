@@ -1,0 +1,71 @@
+# Victor Jimenez portfolio
+
+> Senior Product Engineer & Technical Lead with 13+ years in software architecture, cloud infrastructure, enterprise systems and AI automation.
+
+## About
+
+I build web applications end to end, across frontend, backend, cloud and release engineering. I have contributed to 65 professional projects across 12 sectors as part of project teams throughout my career. I work across architecture, integrations, CI/CD, technical SEO, performance, security and accessibility. I write Rust tooling for AI-assisted engineering workflows.
+
+## Expertise
+
+- Aerospace manufacturing and PLM with CATIA, ENOVIA VPM and IBM Db2. Experience with PDM, BOM and ServiceNow.
+- Co-developed an AI-assisted platform for psychiatric care on the web, iOS and Android using Flutter and Dart. Patients complete assessments and message their care team. Clinicians review AI-generated intake summaries and export reports as PDFs.
+- Built custom WordPress plugins, themes and integrations.
+- Regional privacy and accessibility checks with TrustArc and Playwright.
+- Serverless, event-driven systems with Azure Functions and Azure Storage. Asynchronous processing and fault tolerance.
+- Web product engineering: React, Next.js, Gatsby, Angular, JavaScript, TypeScript, PHP, Node.js and Python
+- AI workflow tooling: Rust command-line tools, agent safety and quality checks, and MCP servers
+- Architecture and integrations: GraphQL, REST APIs, migrations, payments, CRM and authentication
+- Cloud: AWS (EC2, ECS, S3, RDS, Lambda, CloudFront, SQS and CDK) and Docker
+- CI/CD: repeatable builds, static analysis, browser verification and cloud releases
+- Performance and technical SEO: profiling, caching, Core Web Vitals, search metadata and structured data
+- Security and accessibility: audits, OAuth, SSO, permission controls, semantic interfaces and keyboard navigation
+- Automation and technical leadership: requirements analysis, environments, release verification, code reviews and mentorship
+- Platform specialties: Drupal, WordPress, Symfony, Pantheon, Acquia and WP Engine
+
+## Earlier experience
+
+From January 2013 to June 2023, I built Java, C#, ASP.NET and Oracle applications and led migrations to microservices. I connected React and Angular interfaces to Drupal, integrated CyberSource payments, and used Segment and Braze for analytics and personalization. I automated AWS infrastructure with CloudFormation and deployments with GitLab CI and Jenkins. I also led technical planning, reviewed code and mentored developers.
+
+## Project experience
+
+Professional work is presented as anonymous sector totals, with team attribution across engagements. The map groups 65 professional projects into 12 sectors. Eight examples illustrate the work without adding to that total.
+
+- Media and publishing: 8 projects
+- Education and learning: 10 projects
+- Healthcare and research: 6 projects
+- Commerce and business: 9 projects
+- Hospitality and travel: 5 projects
+- Financial services: 5 projects
+- Public-interest platforms: 10 projects
+- Property and housing: 2 projects
+- Legal and professional services: 3 projects
+- Telecommunications: 4 projects
+- Consumer applications: 2 projects
+- Aerospace manufacturing: 1 project
+
+Recent work includes a Next.js and TypeScript operations dashboard and a React and Gatsby booking front end for a hotel group, Python and FastAPI billing APIs, and Playwright test suites.
+
+The filters cover 29 entries, including 12 sector groups, eight professional examples and nine personal projects. The examples cover manufacturing and PLM, psychiatric care, Azure migrations, data integration, privacy automation, telecom payments, education platforms and deployment automation.
+
+My largest personal projects have private repositories.
+
+- AI workflow tooling in Rust. Rust tools for multi-agent orchestration, an MCP server and a suite for web validations. Private repository.
+- Video streaming platform. Next.js, GraphQL, Node.js and Redis for real-time updates, with automated AWS deployments. Private repository.
+- Surco DJ. Spotify and YouTube playlists, guest requests and Wi-Fi device control. Private repository.
+
+Personal public code includes Skills Sentry for Python security checks on AI agent packages, a resilient AWS service in Python (a diploma team project with staged degradation and recovery), a fleet alert service in Python on AWS Lambda (a diploma project), a Jira ticket extractor in JavaScript, Project Context Connector for Drupal and Project Context Connector for WordPress.
+
+On VictorStack AI, I write about coordinating Claude, Codex, Antigravity and Grok with Rust and testing web applications.
+
+## Links
+
+- Portfolio: https://victorjimenezdev.github.io/
+- Technical blog: https://victorstack-ai.github.io/agent-blog/
+- GitHub (personal): https://github.com/victorjimenezdev
+- GitHub (VictorStack): https://github.com/victorstack-ai
+- LinkedIn: https://www.linkedin.com/in/victor-j-8268a2266/
+
+## Contact
+
+- Email: victorcamilo.jimenezv@gmail.com

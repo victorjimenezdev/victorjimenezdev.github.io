@@ -1,0 +1,2502 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f6f2e7" id="theme-color-meta" />
+
+    <title>Victor Jimenez | Senior Product Engineer &amp; Technical Lead</title>
+    <meta
+      name="description"
+      content="Victor Jimenez, Senior Product Engineer &amp; Technical Lead in Bogota, Colombia. 13+ years in software architecture, enterprise systems, AWS, Azure and AI automation."
+    />
+    <meta name="author" content="Victor Jimenez" />
+    <link rel="canonical" href="https://victorjimenezdev.github.io/" />
+    <link rel="manifest" href="manifest.json" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e87b28'/%3E%3Cpath d='M8 9h4.1l3.9 10.4L19.9 9H24l-6.1 15h-3.8z' fill='%230d1a2d'/%3E%3C/svg%3E"
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://victorjimenezdev.github.io/" />
+    <meta property="og:site_name" content="Victor Jimenez" />
+    <meta
+      property="og:title"
+      content="Victor Jimenez | Senior Product Engineer &amp; Technical Lead"
+    />
+    <meta
+      property="og:description"
+      content="Senior Product Engineer &amp; Technical Lead with 13+ years in software architecture, enterprise systems, cloud infrastructure and AI automation."
+    />
+    <meta
+      property="og:image"
+      content="https://victorjimenezdev.github.io/victorstack-workflow.jpg"
+    />
+    <meta
+      property="og:image:alt"
+      content="A laptop feeds work through an inspection station with a return path for revisions."
+    />
+    <meta
+      name="twitter:image:alt"
+      content="A laptop feeds work through an inspection station with a return path for revisions."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Victor Jimenez | Senior Product Engineer &amp; Technical Lead"
+    />
+    <meta
+      name="twitter:description"
+      content="Senior Product Engineer &amp; Technical Lead with 13+ years in software architecture, enterprise systems, cloud infrastructure and AI automation."
+    />
+    <meta
+      name="twitter:image"
+      content="https://victorjimenezdev.github.io/victorstack-workflow.jpg"
+    />
+
+    <script>
+      // Cream paper is the default for everyone; dark is an explicit
+      // choice only. Choices are stored under a versioned key, and a choice
+      // made under the previous palette is dropped once so returning
+      // visitors see the corrected default. The .js class lets CSS ship a
+      // static, conformant fallback when scripting is unavailable.
+      (function () {
+        var root = document.documentElement;
+        root.classList.add('js');
+        try {
+          localStorage.removeItem('theme');
+          var saved = localStorage.getItem('theme-v2');
+          if (saved === 'light' || saved === 'dark') {
+            root.setAttribute('data-theme', saved);
+          }
+        } catch (e) {
+          /* storage blocked; the cream default still applies */
+        }
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Victor Jimenez",
+        "jobTitle": "Senior Product Engineer & Technical Lead",
+        "description": "Senior Product Engineer & Technical Lead with 13+ years in software architecture, enterprise systems, cloud infrastructure and AI automation. 65 professional project contributions across 12 sectors, delivered with project teams.",
+        "url": "https://victorjimenezdev.github.io/",
+        "email": "victorcamilo.jimenezv@gmail.com",
+        "sameAs": [
+          "https://github.com/victorjimenezdev",
+          "https://github.com/victorstack-ai",
+          "https://www.linkedin.com/in/victor-j-8268a2266/"
+        ],
+        "knowsAbout": [
+          "Web Product Engineering",
+          "Technical Leadership",
+          "CI/CD",
+          "Technical SEO",
+          "Web Performance",
+          "Security",
+          "WCAG Accessibility",
+          "API Integrations",
+          "Product Lifecycle Management",
+          "Microsoft Azure",
+          "AI Automation",
+          "Flutter",
+          "Workflow Automation",
+          "React",
+          "Next.js",
+          "TypeScript",
+          "Node.js",
+          "Python",
+          "PHP",
+          "GraphQL",
+          "Amazon Web Services",
+          "Drupal",
+          "WordPress"
+        ]
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-BFH0MQdJ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Rc9ZRZ41.css">
+  </head>
+
+  <body>
+    <!-- The sky is pure decoration: a WebGL scene when available, a layered
+         CSS gradient underneath it otherwise. Neither carries content. -->
+    <div class="sky-fallback" aria-hidden="true"></div>
+    <canvas class="sky" id="sky" aria-hidden="true"></canvas>
+    <div class="phosphor" aria-hidden="true"></div>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <nav class="site-nav wrap" aria-label="Primary">
+        <a class="nav-brand" href="#top">
+          <span class="nav-brand__mark" aria-hidden="true">VJ</span>
+          <span class="nav-brand__name">Victor Jimenez</span>
+        </a>
+
+        <p class="hud-stage" id="hud-stage" aria-hidden="true">
+          <span class="hud-stage__index">00</span>
+          <span class="hud-stage__name">Title screen</span>
+        </p>
+
+        <div class="nav-actions">
+          <div class="nav-links">
+            <a href="#profile">Profile</a>
+            <a href="#expertise">Expertise</a>
+            <a href="#experience">Experience</a>
+            <a href="#work">Work</a>
+            <a href="#agent">AI</a>
+            <a href="#writing">Writing</a>
+            <a href="#contact">Contact</a>
+          </div>
+
+          <button
+            class="icon-btn quickjump-toggle"
+            id="quickjump-toggle"
+            type="button"
+            aria-haspopup="dialog"
+            aria-controls="quickjump"
+            aria-keyshortcuts="Meta+K Control+K"
+            hidden
+          >
+            <span class="visually-hidden">Quick jump</span>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M9 6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3z"
+              />
+            </svg>
+          </button>
+
+          <button
+            class="icon-btn hud-trophies"
+            id="trophy-toggle"
+            type="button"
+            popovertarget="trophies"
+            aria-controls="trophies"
+            aria-expanded="false"
+            hidden
+          >
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z" />
+              <path d="M17 6h3a3 3 0 0 1-3 4M7 6H4a3 3 0 0 0 3 4" />
+            </svg>
+            <span class="hud-trophies__count" id="trophy-count">0</span>
+            <span class="visually-hidden">Achievements</span>
+          </button>
+
+          <button
+            class="icon-btn"
+            id="sound-toggle"
+            type="button"
+            aria-pressed="false"
+            hidden
+          >
+            <span class="visually-hidden">Interface sound</span>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 9h4l5-4v14l-5-4H4z" />
+              <path
+                class="sound-on"
+                d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"
+              />
+              <path class="sound-off" d="m17 9 5 6M22 9l-5 6" />
+            </svg>
+          </button>
+
+          <button
+            class="icon-btn"
+            id="theme-toggle"
+            type="button"
+            aria-label="Switch to dark theme"
+          >
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              data-theme-icon="light"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+              />
+            </svg>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              data-theme-icon="dark"
+              hidden
+            >
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+            </svg>
+          </button>
+
+          <button
+            class="icon-btn nav-toggle"
+            id="nav-toggle"
+            type="button"
+            popovertarget="nav-panel"
+            aria-controls="nav-panel"
+            aria-expanded="false"
+          >
+            <span class="visually-hidden">Menu</span>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            >
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Directly after its trigger so Tab order stays natural; the Popover
+             API supplies Esc, light dismiss, and focus return natively. -->
+        <div class="nav-panel" id="nav-panel" popover>
+          <a href="#profile">Profile</a>
+          <a href="#expertise">Expertise</a>
+          <a href="#experience">Experience</a>
+          <a href="#work">Work</a>
+          <a href="#agent">AI</a>
+          <a href="#writing">Writing</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="trophies" id="trophies" popover>
+          <div class="trophies__head">
+            <p class="trophies__title">Quest log</p>
+            <p class="trophies__score" id="trophy-score">0 of 12 unlocked</p>
+          </div>
+          <ul class="trophies__list" id="trophy-list"></ul>
+        </div>
+      </nav>
+      <div class="hud-xp" aria-hidden="true"><span></span></div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero__planet" id="hero-planet" aria-hidden="true">
+          <span class="reticle reticle--outer"></span>
+          <span class="reticle reticle--inner"></span>
+          <span class="hero__grab"></span>
+          <span class="hero__leader"></span>
+          <span class="hero__coords">04.71 N / 74.07 W</span>
+          <span class="hero__coords hero__home">Home base: Bogotá</span>
+        </div>
+
+        <div class="wrap hero__inner">
+          <div class="hero__beat hero__beat--id">
+            <p class="hero__status">
+              <span class="hero__pulse" aria-hidden="true"></span>
+              Player one ready
+            </p>
+            <p class="hero__eyebrow">Bogotá, Colombia. English and Spanish.</p>
+            <h1 class="hero__title">
+              Senior <span class="accent">Product Engineer</span> &amp;
+              Technical Lead
+            </h1>
+            <p class="hero__roles" id="hero-roles">
+              Software Architecture, Cloud Infrastructure, Enterprise Systems
+              &amp; AI Automation
+            </p>
+          </div>
+          <div class="hero__beat hero__beat--pitch">
+            <p class="hero__lede">
+              I have 13+ years of experience building web applications,
+              enterprise systems and cloud infrastructure across aerospace
+              manufacturing, healthcare, finance, hospitality,
+              telecommunications and media.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary btn--start" href="#profile" data-start>
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+                Press start
+              </a>
+              <a
+                class="btn btn--ghost"
+                href="Victor_Jimenez_CV.pdf"
+                download="Victor_Jimenez_CV.pdf"
+                data-achievement="recruiter"
+              >
+                Download CV
+              </a>
+            </div>
+          </div>
+          <div class="hero__beat hero__beat--proof">
+            <dl class="hero__facts" aria-label="Career experience">
+              <div>
+                <dt>Professional projects</dt>
+                <dd><a class="hero__fact-link" href="#work">65</a></dd>
+              </div>
+              <div>
+                <dt>Industry sectors</dt>
+                <dd>
+                  <a class="hero__fact-link" href="#work" data-galaxy-link
+                    >12</a
+                  >
+                </dd>
+              </div>
+              <div>
+                <dt>Engineering experience</dt>
+                <dd>
+                  <a class="hero__fact-link" href="#experience">13+ years</a>
+                </dd>
+              </div>
+            </dl>
+            <p class="hero__attribution">
+              Project contributions delivered with teams across my career.
+            </p>
+          </div>
+        </div>
+
+        <span class="hero__scroll" aria-hidden="true"><span>Scroll</span></span>
+      </section>
+
+      <section class="marquee" aria-labelledby="stack-heading">
+        <h2 class="visually-hidden" id="stack-heading">Technology stack</h2>
+        <div class="marquee__bar wrap">
+          <p class="stage-tag" aria-hidden="true">Inventory</p>
+          <button
+            class="btn btn--ghost btn--small marquee__control"
+            id="marquee-toggle"
+            type="button"
+            aria-controls="marquee-track"
+          >
+            Pause stack animation
+          </button>
+        </div>
+        <div class="marquee__viewport">
+          <div class="marquee__track" id="marquee-track">
+            <span
+              class="marquee__item"
+              data-tree-jump="engineering"
+              data-tool="React"
+            >
+              <img
+                src="icons/react.svg"
+                alt=""
+                width="28"
+                height="28"
+              />React</span
+            >
+            <span
+              class="marquee__item"
+              data-tree-jump="engineering"
+              data-tool="Next.js"
+            >
+              <img
+                src="icons/nextjs.svg"
+                alt=""
+                width="28"
+                height="28"
+                data-invert
+              />Next.js</span
+            >
+            <span
+              class="marquee__item"
+              data-tree-jump="engineering"
+              data-tool="TypeScript"
+              ><img
+                src="data:image/svg+xml,%3csvg%20role='img'%20viewBox='0%200%2024%2024'%20xmlns='http://www.w3.org/2000/svg'%3e%3ctitle%3eTypeScript%3c/title%3e%3cpath%20d='M1.125%200C.502%200%200%20.502%200%201.125v21.75C0%2023.498.502%2024%201.125%2024h21.75c.623%200%201.125-.502%201.125-1.125V1.125C24%20.502%2023.498%200%2022.875%200zm17.363%209.75c.612%200%201.154.037%201.627.111a6.38%206.38%200%200%201%201.306.34v2.458a3.95%203.95%200%200%200-.643-.361%205.093%205.093%200%200%200-.717-.26%205.453%205.453%200%200%200-1.426-.2c-.3%200-.573.028-.819.086a2.1%202.1%200%200%200-.623.242c-.17.104-.3.229-.393.374a.888.888%200%200%200-.14.49c0%20.196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407%201.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214%201.253%200%20.657-.125%201.21-.373%201.656a3.033%203.033%200%200%201-1.012%201.085%204.38%204.38%200%200%201-1.487.596c-.566.12-1.163.18-1.79.18a9.916%209.916%200%200%201-1.84-.164%205.544%205.544%200%200%201-1.512-.493v-2.63a5.033%205.033%200%200%200%203.237%201.2c.333%200%20.624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023%201.023%200%200%200-.074-1.089%202.12%202.12%200%200%200-.537-.5%205.597%205.597%200%200%200-.807-.444%2027.72%2027.72%200%200%200-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005%200-.614.123-1.141.369-1.582.246-.441.58-.804%201.004-1.089a4.494%204.494%200%200%201%201.47-.629%207.536%207.536%200%200%201%201.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z'/%3e%3c/svg%3e"
+                alt=""
+                width="28"
+                height="28"
+                data-invert
+              />TypeScript</span
+            >
+            <span
+              class="marquee__item"
+              data-tree-jump="engineering"
+              data-tool="Rust"
+              ><img
+                src="./assets/rust-D6rkhKyD.svg"
+                alt=""
+                width="28"
+                height="28"
+                data-invert
+              />Rust</span
+            >
+            <span
+              class="marquee__item"
+              data-tree-jump="architecture"
+              data-tool="Azure Functions"
+              ><img
+                src="icons/azure.svg"
+                alt=""
+                width="28"
+                height="28"
+              />Azure</span
+            >
+            <span
+              class="marquee__item"
+              data-tree-jump="engineering"
+              data-tool="Flutter"
+              ><img
+                src="icons/flutter.svg"
+                alt=""
+                width="28"
+                height="28"
+              />Flutter</span
+            >
+            <span
+              class="marquee__item"
+              data-tree-jump="engineering"
+              data-tool="Python"
+            >
+              <img
+                src="icons/python.svg"
+                alt=""
+                width="28"
+                height="28"
+              />Python</span
+            >
+            <span
+              class="marquee__item"
+              data-tree-jump="engineering"
+              data-tool="Angular"
+              ><img
+                src="data:image/svg+xml,%3csvg%20role='img'%20viewBox='0%200%2024%2024'%20xmlns='http://www.w3.org/2000/svg'%3e%3ctitle%3eAngular%3c/title%3e%3cpath%20d='M16.712%2017.711H7.288l-1.204%202.916L12%2024l5.916-3.373-1.204-2.916ZM14.692%200l7.832%2016.855.814-12.856L14.692%200ZM9.308%200%20.662%203.999l.814%2012.856L9.308%200Zm-.405%2013.93h6.198L12%206.396%208.903%2013.93Z'/%3e%3c/svg%3e"
+                alt=""
+                width="28"
+                height="28"
+                data-invert
+              />Angular</span
+            >
+            <span
+              class="marquee__item"
+              data-tree-jump="engineering"
+              data-tool="PHP"
+              ><img
+                src="data:image/svg+xml,%3csvg%20role='img'%20viewBox='0%200%2024%2024'%20xmlns='http://www.w3.org/2000/svg'%3e%3ctitle%3ePHP%3c/title%3e%3cpath%20d='M7.01%2010.207h-.944l-.515%202.648h.838c.556%200%20.97-.105%201.242-.314.272-.21.455-.559.55-1.049.092-.47.05-.802-.124-.995-.175-.193-.523-.29-1.047-.29zM12%205.688C5.373%205.688%200%208.514%200%2012s5.373%206.313%2012%206.313S24%2015.486%2024%2012c0-3.486-5.373-6.312-12-6.312zm-3.26%207.451c-.261.25-.575.438-.917.551-.336.108-.765.164-1.285.164H5.357l-.327%201.681H3.652l1.23-6.326h2.65c.797%200%201.378.209%201.744.628.366.418.476%201.002.33%201.752a2.836%202.836%200%200%201-.305.847c-.143.255-.33.49-.561.703zm4.024.715l.543-2.799c.063-.318.039-.536-.068-.651-.107-.116-.336-.174-.687-.174H11.46l-.704%203.625H9.388l1.23-6.327h1.367l-.327%201.682h1.218c.767%200%201.295.134%201.586.401s.378.7.263%201.299l-.572%202.944h-1.389zm7.597-2.265a2.782%202.782%200%200%201-.305.847c-.143.255-.33.49-.561.703a2.44%202.44%200%200%201-.917.551c-.336.108-.765.164-1.286.164h-1.18l-.327%201.682h-1.378l1.23-6.326h2.649c.797%200%201.378.209%201.744.628.366.417.477%201.001.331%201.751zM17.766%2010.207h-.943l-.516%202.648h.838c.557%200%20.971-.105%201.242-.314.272-.21.455-.559.551-1.049.092-.47.049-.802-.125-.995s-.524-.29-1.047-.29z'/%3e%3c/svg%3e"
+                alt=""
+                width="28"
+                height="28"
+                data-invert
+              />PHP</span
+            >
+            <span
+              class="marquee__item"
+              data-tree-jump="engineering"
+              data-tool="GraphQL"
+              ><img
+                src="data:image/svg+xml,%3csvg%20role='img'%20viewBox='0%200%2024%2024'%20xmlns='http://www.w3.org/2000/svg'%3e%3ctitle%3eGraphQL%3c/title%3e%3cpath%20d='M12.002%200a2.138%202.138%200%201%200%200%204.277%202.138%202.138%200%201%200%200-4.277zm8.54%204.931a2.138%202.138%200%201%200%200%204.277%202.138%202.138%200%201%200%200-4.277zm0%209.862a2.138%202.138%200%201%200%200%204.277%202.138%202.138%200%201%200%200-4.277zm-8.54%204.931a2.138%202.138%200%201%200%200%204.276%202.138%202.138%200%201%200%200-4.276zm-8.542-4.93a2.138%202.138%200%201%200%200%204.276%202.138%202.138%200%201%200%200-4.277zm0-9.863a2.138%202.138%200%201%200%200%204.277%202.138%202.138%200%201%200%200-4.277zm8.542-3.378L2.953%206.777v10.448l9.049%205.224%209.047-5.224V6.777zm0%201.601%207.66%2013.27H4.34zm-1.387.371L3.97%2015.037V7.363zm2.774%200%206.646%203.838v7.674zM5.355%2017.44h13.293l-6.646%203.836z'/%3e%3c/svg%3e"
+                alt=""
+                width="28"
+                height="28"
+                data-invert
+              />GraphQL</span
+            >
+            <span
+              class="marquee__item"
+              data-tree-jump="platforms"
+              data-tool="Drupal 7-11"
+            >
+              <img
+                src="icons/drupal.svg"
+                alt=""
+                width="28"
+                height="28"
+              />Drupal</span
+            >
+            <span
+              class="marquee__item"
+              data-tree-jump="platforms"
+              data-tool="WordPress"
+            >
+              <img
+                src="icons/wordpress.svg"
+                alt=""
+                width="28"
+                height="28"
+                data-invert
+              />WordPress</span
+            >
+            <span
+              class="marquee__item"
+              data-tree-jump="platforms"
+              data-tool="WP Engine"
+            >
+              <img
+                src="icons/wpengine.svg"
+                alt=""
+                width="28"
+                height="28"
+                data-invert
+              />WP Engine</span
+            >
+            <span
+              class="marquee__item"
+              data-tree-jump="platforms"
+              data-tool="Pantheon"
+            >
+              <img
+                src="icons/pantheon.svg"
+                alt=""
+                width="28"
+                height="28"
+                data-invert
+              />Pantheon</span
+            >
+            <span
+              class="marquee__item"
+              data-tree-jump="platforms"
+              data-tool="Acquia"
+            >
+              <img src="acquia.svg" alt="" width="28" height="28" />Acquia</span
+            >
+            <span
+              class="marquee__item"
+              data-tree-jump="architecture"
+              data-tool="AWS EC2"
+            >
+              <img
+                src="icons/aws.svg"
+                alt=""
+                width="28"
+                height="28"
+                data-invert
+              />AWS</span
+            >
+            <span
+              class="marquee__item"
+              data-tree-jump="delivery"
+              data-tool="Docker"
+              ><img
+                src="data:image/svg+xml,%3csvg%20role='img'%20viewBox='0%200%2024%2024'%20xmlns='http://www.w3.org/2000/svg'%3e%3ctitle%3eDocker%3c/title%3e%3cpath%20d='M13.983%2011.078h2.119a.186.186%200%2000.186-.185V9.006a.186.186%200%2000-.186-.186h-2.119a.185.185%200%2000-.185.185v1.888c0%20.102.083.185.185.185m-2.954-5.43h2.118a.186.186%200%2000.186-.186V3.574a.186.186%200%2000-.186-.185h-2.118a.185.185%200%2000-.185.185v1.888c0%20.102.082.185.185.185m0%202.716h2.118a.187.187%200%2000.186-.186V6.29a.186.186%200%2000-.186-.185h-2.118a.185.185%200%2000-.185.185v1.887c0%20.102.082.185.185.186m-2.93%200h2.12a.186.186%200%2000.184-.186V6.29a.185.185%200%2000-.185-.185H8.1a.185.185%200%2000-.185.185v1.887c0%20.102.083.185.185.186m-2.964%200h2.119a.186.186%200%2000.185-.186V6.29a.185.185%200%2000-.185-.185H5.136a.186.186%200%2000-.186.185v1.887c0%20.102.084.185.186.186m5.893%202.715h2.118a.186.186%200%2000.186-.185V9.006a.186.186%200%2000-.186-.186h-2.118a.185.185%200%2000-.185.185v1.888c0%20.102.082.185.185.185m-2.93%200h2.12a.185.185%200%2000.184-.185V9.006a.185.185%200%2000-.184-.186h-2.12a.185.185%200%2000-.184.185v1.888c0%20.102.083.185.185.185m-2.964%200h2.119a.185.185%200%2000.185-.185V9.006a.185.185%200%2000-.184-.186h-2.12a.186.186%200%2000-.186.186v1.887c0%20.102.084.185.186.185m-2.92%200h2.12a.185.185%200%2000.184-.185V9.006a.185.185%200%2000-.184-.186h-2.12a.185.185%200%2000-.184.185v1.888c0%20.102.082.185.185.185M23.763%209.89c-.065-.051-.672-.51-1.954-.51-.338.001-.676.03-1.01.087-.248-1.7-1.653-2.53-1.716-2.566l-.344-.199-.226.327c-.284.438-.49.922-.612%201.43-.23.97-.09%201.882.403%202.661-.595.332-1.55.413-1.744.42H.751a.751.751%200%2000-.75.748%2011.376%2011.376%200%2000.692%204.062c.545%201.428%201.355%202.48%202.41%203.124%201.18.723%203.1%201.137%205.275%201.137.983.003%201.963-.086%202.93-.266a12.248%2012.248%200%20003.823-1.389c.98-.567%201.86-1.288%202.61-2.136%201.252-1.418%201.998-2.997%202.553-4.4h.221c1.372%200%202.215-.549%202.68-1.009.309-.293.55-.65.707-1.046l.098-.288Z'/%3e%3c/svg%3e"
+                alt=""
+                width="28"
+                height="28"
+                data-invert
+              />Docker</span
+            >
+            <span
+              class="marquee__item"
+              data-tree-jump="delivery"
+              data-tool="Playwright"
+              ><img
+                src="icons/playwright.svg"
+                alt=""
+                width="28"
+                height="28"
+              />Playwright</span
+            >
+            <span
+              class="marquee__item"
+              data-tree-jump="performance"
+              data-tool="Redis"
+              ><img
+                src="data:image/svg+xml,%3csvg%20role='img'%20viewBox='0%200%2024%2024'%20xmlns='http://www.w3.org/2000/svg'%3e%3ctitle%3eRedis%3c/title%3e%3cpath%20d='M22.71%2013.145c-1.66%202.092-3.452%204.483-7.038%204.483-3.203%200-4.397-2.825-4.48-5.12.701%201.484%202.073%202.685%204.214%202.63%204.117-.133%206.94-3.852%206.94-7.239%200-4.05-3.022-6.972-8.268-6.972-3.752%200-8.4%201.428-11.455%203.685C2.59%206.937%203.885%209.958%204.35%209.626c2.648-1.904%204.748-3.13%206.784-3.744C8.12%209.244.886%2017.05%200%2018.425c.1%201.261%201.66%204.648%202.424%204.648.232%200%20.431-.133.664-.365a100.49%20100.49%200%200%200%205.54-6.765c.222%203.104%201.748%206.898%206.014%206.898%203.819%200%207.604-2.756%209.33-8.965.2-.764-.73-1.361-1.261-.73zm-4.349-5.013c0%201.959-1.926%202.922-3.685%202.922-.941%200-1.664-.247-2.235-.568%201.051-1.592%202.092-3.225%203.21-4.973%201.972.334%202.71%201.43%202.71%202.619z'/%3e%3c/svg%3e"
+                alt=""
+                width="28"
+                height="28"
+                data-invert
+              />Redis</span
+            >
+            <span
+              class="marquee__item"
+              data-tree-jump="engineering"
+              data-tool="Node.js"
+            >
+              <img
+                src="icons/nodejs.svg"
+                alt=""
+                width="28"
+                height="28"
+              />Node.js</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section reveal"
+        id="profile"
+        aria-labelledby="profile-heading"
+        data-stage="01"
+        data-stage-name="Character sheet"
+      >
+        <div class="wrap">
+          <div class="section__head">
+            <p class="stage-tag" aria-hidden="true">
+              <span>Stage 01</span> Character sheet
+            </p>
+            <h2 class="section-title" id="profile-heading">Player profile</h2>
+            <p class="section-intro">
+              My CV as a character sheet. Every stat is from my real career
+              record. Select a tech tree to inspect its tools.
+            </p>
+          </div>
+
+          <div class="sheet">
+            <article class="sheet__identity" data-tilt>
+              <div class="avatar" aria-hidden="true">
+                <span class="avatar__ring avatar__ring--a"></span>
+                <span class="avatar__ring avatar__ring--b"></span>
+                <span class="avatar__core">VJ</span>
+                <span class="avatar__scan"></span>
+              </div>
+              <div class="sheet__name">
+                <p class="sheet__kicker">Player one</p>
+                <h3>Victor Jimenez</h3>
+                <p class="sheet__class">
+                  Class: Senior Product Engineer &amp; Technical Lead
+                </p>
+              </div>
+              <div
+                class="xp"
+                role="img"
+                aria-label="13 or more years of engineering experience, since 2013"
+              >
+                <p class="xp__label" aria-hidden="true">
+                  <span>Experience</span><span>13+ years</span>
+                </p>
+                <span class="xp__bar" aria-hidden="true">
+                  <span style="--i: 0"></span><span style="--i: 1"></span
+                  ><span style="--i: 2"></span><span style="--i: 3"></span
+                  ><span style="--i: 4"></span><span style="--i: 5"></span
+                  ><span style="--i: 6"></span><span style="--i: 7"></span
+                  ><span style="--i: 8"></span><span style="--i: 9"></span
+                  ><span style="--i: 10"></span><span style="--i: 11"></span
+                  ><span style="--i: 12"></span>
+                </span>
+              </div>
+              <dl class="sheet__stats">
+                <div>
+                  <dt>Home base</dt>
+                  <dd>Bogotá, Colombia</dd>
+                </div>
+                <div>
+                  <dt>Language packs</dt>
+                  <dd>English and Spanish</dd>
+                </div>
+                <div>
+                  <dt>Specialty</dt>
+                  <dd>
+                    Software architecture, cloud infrastructure, enterprise
+                    systems and AI automation
+                  </dd>
+                </div>
+                <div>
+                  <dt>Quests completed</dt>
+                  <dd>65 professional projects in 12 sectors</dd>
+                </div>
+                <div>
+                  <dt>Current chapter</dt>
+                  <dd>Technical leadership, since 2023</dd>
+                </div>
+              </dl>
+            </article>
+
+            <div class="sheet__trees techtree" id="techtree">
+              <div class="techtree__head">
+                <h3 class="techtree__title">Tech trees</h3>
+                <p class="techtree__hint">
+                  Six skill groups from my CV, with the real tools in each.
+                </p>
+              </div>
+              <div class="techtree__stage">
+                <svg
+                  class="techtree__links"
+                  aria-hidden="true"
+                  viewBox="0 0 100 100"
+                ></svg>
+                <div class="techtree__trees">
+                  <section
+                    class="tree"
+                    id="tree-engineering"
+                    data-tree="engineering"
+                    data-hue="52"
+                  >
+                    <h4 class="tree__name">Engineering</h4>
+                    <ul class="tree__tools">
+                      <li>React</li>
+                      <li>Next.js</li>
+                      <li>Gatsby</li>
+                      <li>Angular</li>
+                      <li>JavaScript</li>
+                      <li>Java</li>
+                      <li>C#</li>
+                      <li>ASP.NET</li>
+                      <li>TypeScript</li>
+                      <li>HTML</li>
+                      <li>CSS</li>
+                      <li>PHP</li>
+                      <li>Node.js</li>
+                      <li>Express</li>
+                      <li>Python</li>
+                      <li>FastAPI</li>
+                      <li>Flutter</li>
+                      <li>Dart</li>
+                      <li>Rust</li>
+                      <li>GraphQL</li>
+                      <li>REST APIs</li>
+                    </ul>
+                  </section>
+                  <section
+                    class="tree"
+                    id="tree-delivery"
+                    data-tree="delivery"
+                    data-hue="52"
+                  >
+                    <h4 class="tree__name">Delivery &amp; automation</h4>
+                    <ul class="tree__tools">
+                      <li>CI/CD</li>
+                      <li>GitHub</li>
+                      <li>GitLab CI</li>
+                      <li>Jenkins</li>
+                      <li>Bitbucket</li>
+                      <li>Docker</li>
+                      <li>Lando/DDEV</li>
+                      <li>PHPCS</li>
+                      <li>PHPStan</li>
+                      <li>SonarQube</li>
+                      <li>Playwright</li>
+                      <li>Vitest</li>
+                      <li>Jest</li>
+                      <li>MCP</li>
+                      <li>Multi-agent orchestration</li>
+                      <li>AI automation</li>
+                      <li>Web validation</li>
+                    </ul>
+                  </section>
+                  <section
+                    class="tree"
+                    id="tree-performance"
+                    data-tree="performance"
+                    data-hue="52"
+                  >
+                    <h4 class="tree__name">Performance &amp; SEO</h4>
+                    <ul class="tree__tools">
+                      <li>Technical SEO</li>
+                      <li>Core Web Vitals</li>
+                      <li>Profiling</li>
+                      <li>Redis</li>
+                      <li>Varnish</li>
+                      <li>CDNs</li>
+                      <li>New Relic</li>
+                    </ul>
+                  </section>
+                  <section
+                    class="tree"
+                    id="tree-security"
+                    data-tree="security"
+                    data-hue="52"
+                  >
+                    <h4 class="tree__name">Security &amp; accessibility</h4>
+                    <ul class="tree__tools">
+                      <li>OAuth</li>
+                      <li>SSO</li>
+                      <li>Security audits</li>
+                      <li>Remediation</li>
+                      <li>Consent testing</li>
+                      <li>TrustArc</li>
+                      <li>Privacy engineering</li>
+                      <li>Semantic interfaces</li>
+                      <li>Keyboard navigation</li>
+                      <li>WCAG</li>
+                    </ul>
+                  </section>
+                  <section
+                    class="tree"
+                    id="tree-architecture"
+                    data-tree="architecture"
+                    data-hue="52"
+                  >
+                    <h4 class="tree__name">Architecture &amp; cloud</h4>
+                    <ul class="tree__tools">
+                      <li>API integrations</li>
+                      <li>Migrations</li>
+                      <li>Microservices</li>
+                      <li>AWS EC2</li>
+                      <li>ECS</li>
+                      <li>S3</li>
+                      <li>RDS</li>
+                      <li>Lambda</li>
+                      <li>CloudFront</li>
+                      <li>SQS</li>
+                      <li>AWS CDK</li>
+                      <li>AWS CloudFormation</li>
+                      <li>Azure Functions</li>
+                      <li>Azure Storage</li>
+                      <li>Serverless</li>
+                      <li>Distributed systems</li>
+                      <li>Event-driven architecture</li>
+                      <li>Asynchronous processing</li>
+                      <li>Fault tolerance</li>
+                      <li>PostgreSQL</li>
+                      <li>MySQL</li>
+                      <li>Oracle</li>
+                      <li>WebSockets</li>
+                      <li>Technical planning</li>
+                      <li>Code reviews</li>
+                      <li>Mentorship</li>
+                    </ul>
+                  </section>
+                  <section
+                    class="tree"
+                    id="tree-platforms"
+                    data-tree="platforms"
+                    data-hue="52"
+                  >
+                    <h4 class="tree__name">Web &amp; industrial platforms</h4>
+                    <ul class="tree__tools">
+                      <li>Drupal 7-11</li>
+                      <li>WordPress</li>
+                      <li>Symfony</li>
+                      <li>Custom modules</li>
+                      <li>Themes</li>
+                      <li>Composer</li>
+                      <li>Drush</li>
+                      <li>Pantheon</li>
+                      <li>Acquia</li>
+                      <li>WP Engine</li>
+                      <li>CyberSource</li>
+                      <li>Segment</li>
+                      <li>Braze</li>
+                      <li>PLM</li>
+                      <li>PDM</li>
+                      <li>BOM</li>
+                      <li>CATIA</li>
+                      <li>ENOVIA VPM</li>
+                      <li>IBM Db2</li>
+                      <li>ServiceNow</li>
+                    </ul>
+                  </section>
+                </div>
+              </div>
+            </div>
+
+            <div class="sheet__side">
+              <section class="panel" aria-labelledby="training-heading">
+                <h3 class="panel__title" id="training-heading">
+                  Training arcs
+                </h3>
+                <p class="panel__sub">Education</p>
+                <ul class="arcs">
+                  <li class="arc">
+                    <span class="arc__seal" aria-hidden="true"></span>
+                    <p class="arc__name">
+                      Diploma in Software Architecture and Cloud Computing
+                    </p>
+                    <p class="arc__meta">
+                      Pontificia Universidad Javeriana Cali. In progress.
+                    </p>
+                  </li>
+                  <li class="arc">
+                    <span class="arc__seal" aria-hidden="true"></span>
+                    <p class="arc__name">
+                      B.S. in Information Systems Engineering
+                    </p>
+                    <p class="arc__meta">UNAD, Colombia. 2019 to 2024.</p>
+                  </li>
+                  <li class="arc">
+                    <span class="arc__seal" aria-hidden="true"></span>
+                    <p class="arc__name">
+                      Associate degree in Information Systems
+                    </p>
+                    <p class="arc__meta">
+                      Universidad del Valle. 2009 to 2012.
+                    </p>
+                  </li>
+                  <li class="arc">
+                    <span class="arc__seal" aria-hidden="true"></span>
+                    <p class="arc__name">English C1 program</p>
+                    <p class="arc__meta">EC English School, Brighton, UK.</p>
+                  </li>
+                </ul>
+              </section>
+
+              <section class="panel" aria-labelledby="equipment-heading">
+                <h3 class="panel__title" id="equipment-heading">Equipment</h3>
+                <h4 class="panel__sub" id="private-projects">
+                  Personal private code
+                </h4>
+                <ul
+                  class="slots slots--private"
+                  aria-labelledby="private-projects"
+                >
+                  <li class="slot">
+                    <strong>AI workflow tooling in Rust</strong>
+                    <p>
+                      Rust tools for multi-agent orchestration, an MCP server
+                      and a suite for web validations. Private repository.
+                    </p>
+                  </li>
+                  <li class="slot">
+                    <strong>Video streaming platform</strong>
+                    <p>
+                      Next.js, GraphQL, Node.js and Redis for real-time updates,
+                      with automated AWS deployments. Private repository.
+                    </p>
+                  </li>
+                  <li class="slot">
+                    <strong>Surco DJ</strong>
+                    <p>
+                      Spotify and YouTube playlists, guest requests and Wi-Fi
+                      device control. Private repository.
+                    </p>
+                  </li>
+                </ul>
+                <h4 class="panel__sub" id="public-projects">
+                  Personal public code
+                </h4>
+                <ul class="slots" aria-labelledby="public-projects">
+                  <li class="slot" data-tilt>
+                    <a
+                      href="https://github.com/victorstack-ai/skills-sentry"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Skills Sentry</a
+                    >
+                    <p>
+                      Python security checks for AI agent packages in CI/CD
+                      pipelines.
+                    </p>
+                  </li>
+                  <li class="slot" data-tilt>
+                    <a
+                      href="https://github.com/victorjimenezdev/m3-arquitecturas-resilientes"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Resilient AWS service</a
+                    >
+                    <p>
+                      Diploma team project. Python on AWS Lambda with staged
+                      degradation and recovery.
+                    </p>
+                  </li>
+                  <li class="slot" data-tilt>
+                    <a
+                      href="https://github.com/victorjimenezdev/m2-alerta-flota-python"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Fleet alert service</a
+                    >
+                    <p>
+                      Diploma project. Python on AWS Lambda for vehicle events
+                      and emergency alerts.
+                    </p>
+                  </li>
+                  <li class="slot" data-tilt>
+                    <a
+                      href="https://github.com/victorjimenezdev/jiraextractor"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Jira ticket extractor</a
+                    >
+                    <p>
+                      JavaScript tool. Tickets and attachments as structured
+                      JSON.
+                    </p>
+                  </li>
+                  <li class="slot" data-tilt>
+                    <a
+                      href="https://github.com/victorjimenezdev/project_context_connector"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Project Context Connector</a
+                    >
+                    <p>
+                      Drupal module. Read-only site snapshots for automation and
+                      CI/CD tools.
+                    </p>
+                  </li>
+                  <li class="slot" data-tilt>
+                    <a
+                      href="https://github.com/victorjimenezdev/project-context-connector-wp"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Project Context Connector for WordPress</a
+                    >
+                    <p>
+                      Read-only site context for external tools and automation.
+                    </p>
+                  </li>
+                </ul>
+              </section>
+
+              <div class="panel savefile">
+                <h3 class="panel__title">Save file</h3>
+                <p class="panel__sub">CV download and finale</p>
+                <p>The full CV, as a PDF.</p>
+                <a
+                  class="btn btn--primary savefile__btn"
+                  href="Victor_Jimenez_CV.pdf"
+                  download="Victor_Jimenez_CV.pdf"
+                  data-achievement="recruiter"
+                >
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M12 4v11M7 10l5 5 5-5M5 20h14" />
+                  </svg>
+                  Download CV
+                </a>
+                <span class="savefile__bar" aria-hidden="true"
+                  ><span></span
+                ></span>
+                <button
+                  class="btn btn--ghost boss-launch"
+                  id="boss-launch"
+                  type="button"
+                  hidden
+                >
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M12 2l2.6 6.9L22 9.5l-5.6 4.8L18.2 22 12 18l-6.2 4 1.8-7.7L2 9.5l7.4-.6z"
+                    />
+                  </svg>
+                  Launch final sequence
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section reveal"
+        id="expertise"
+        data-stage="02"
+        data-stage-name="Abilities"
+      >
+        <div class="wrap">
+          <div class="section__head">
+            <p class="stage-tag" aria-hidden="true">
+              <span>Stage 02</span> Abilities
+            </p>
+            <h2 class="section-title">Core expertise</h2>
+            <p class="section-intro">
+              Eight abilities, all unlocked. Move your pointer over a card to
+              inspect it.
+            </p>
+          </div>
+          <div class="bento">
+            <article class="card" data-tilt>
+              <span class="card__icon">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19l4-1 8-8a2.8 2.8 0 0 0-4-4l-8 8z" />
+                  <path d="M15 5l4 4" />
+                </svg>
+              </span>
+              <h3 class="card__title">Web product engineering</h3>
+              <p class="card__body">
+                Frontend and backend development with
+                <strong
+                  >React, Next.js, TypeScript, PHP, Node.js and Python</strong
+                >. Dashboards, booking front ends, payment portals and
+                API-driven applications.
+              </p>
+              <button
+                class="card__inspect"
+                type="button"
+                data-tree-jump="engineering"
+                data-tool="React"
+                aria-label="Inspect stack: Web product engineering, in the tech trees"
+                hidden
+              >
+                Inspect stack
+              </button>
+            </article>
+
+            <article class="card" data-tilt>
+              <span class="card__icon">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M13 2L4 14h6l-1 8 9-12h-6z" />
+                </svg>
+              </span>
+              <h3 class="card__title">Performance</h3>
+              <p class="card__body">
+                Profiling, caching and cloud delivery with
+                <strong>Redis, Varnish and CDNs</strong>. I investigate
+                bottlenecks and improve Core Web Vitals.
+              </p>
+              <button
+                class="card__inspect"
+                type="button"
+                data-tree-jump="performance"
+                data-tool="Core Web Vitals"
+                aria-label="Inspect stack: Performance, in the tech trees"
+                hidden
+              >
+                Inspect stack
+              </button>
+            </article>
+
+            <article class="card" data-tilt>
+              <span class="card__icon">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 8v8M8 12h8" />
+                </svg>
+              </span>
+              <h3 class="card__title">Accessibility</h3>
+              <p class="card__body">
+                <strong>WCAG AA</strong> audits and remediation: semantic
+                structure, correct ARIA, and keyboard paths that actually work.
+              </p>
+              <button
+                class="card__inspect"
+                type="button"
+                data-tree-jump="security"
+                data-tool="WCAG"
+                aria-label="Inspect stack: Accessibility, in the tech trees"
+                hidden
+              >
+                Inspect stack
+              </button>
+            </article>
+
+            <article class="card" data-tilt>
+              <span class="card__icon">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="12" r="2.5" />
+                  <ellipse cx="12" cy="12" rx="10" ry="4.5" />
+                  <ellipse
+                    cx="12"
+                    cy="12"
+                    rx="10"
+                    ry="4.5"
+                    transform="rotate(60 12 12)"
+                  />
+                  <ellipse
+                    cx="12"
+                    cy="12"
+                    rx="10"
+                    ry="4.5"
+                    transform="rotate(120 12 12)"
+                  />
+                </svg>
+              </span>
+              <h3 class="card__title">Architecture &amp; integrations</h3>
+              <p class="card__body">
+                API design and integration with
+                <strong>GraphQL and REST</strong>. Decoupled interfaces,
+                migrations, payment systems, CRM and authentication.
+              </p>
+              <button
+                class="card__inspect"
+                type="button"
+                data-tree-jump="architecture"
+                data-tool="API integrations"
+                aria-label="Inspect stack: Architecture and integrations, in the tech trees"
+                hidden
+              >
+                Inspect stack
+              </button>
+            </article>
+
+            <article class="card" data-tilt>
+              <span class="card__icon">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 15c-1.5 1.3-2 4-2 6 2 0 4.7-.5 6-2" />
+                  <path
+                    d="M9 18l-3-3c1.6-4.8 5.5-10 13-11-1 7.5-6.2 11.4-11 13z"
+                  />
+                  <path d="M14.5 9.5h.01" />
+                </svg>
+              </span>
+              <h3 class="card__title">CI/CD &amp; release engineering</h3>
+              <p class="card__body">
+                Repeatable builds and deployments,
+                <strong>static analysis and browser verification</strong>. I
+                support cloud releases and investigate regressions.
+              </p>
+              <button
+                class="card__inspect"
+                type="button"
+                data-tree-jump="delivery"
+                data-tool="CI/CD"
+                aria-label="Inspect stack: CI/CD and release engineering, in the tech trees"
+                hidden
+              >
+                Inspect stack
+              </button>
+            </article>
+
+            <article class="card" id="ability-ai" data-tilt>
+              <span class="card__icon">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="4" y="4" width="16" height="16" rx="3" />
+                  <path d="M9 9h6v6H9zM2 10h2M2 14h2M20 10h2M20 14h2" />
+                </svg>
+              </span>
+              <h3 class="card__title">AI-assisted delivery</h3>
+              <p class="card__body">
+                I build automation for requirements analysis, environment setup,
+                browser verification and release monitoring, with
+                <strong>review and validation</strong> before delivery. I write
+                the command-line tools and safety checks for these AI workflows
+                in <strong>Rust</strong>.
+              </p>
+              <button
+                class="card__inspect"
+                type="button"
+                data-tree-jump="delivery"
+                data-tool="AI automation"
+                aria-label="Inspect stack: AI-assisted delivery, in the tech trees"
+                hidden
+              >
+                Inspect stack
+              </button>
+            </article>
+            <article class="card" data-tilt>
+              <span class="card__icon"
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M12 3l8 3v6c0 5-3.4 8-8 9-4.6-1-8-4-8-9V6z" />
+                  <path d="M9 12l2 2 4-4" /></svg
+              ></span>
+              <h3 class="card__title">Security</h3>
+              <p class="card__body">
+                Security audits and remediation,
+                <strong>OAuth and SSO</strong> integrations,
+                permission-controlled APIs and review of access boundaries.
+              </p>
+              <button
+                class="card__inspect"
+                type="button"
+                data-tree-jump="security"
+                data-tool="Security audits"
+                aria-label="Inspect stack: Security, in the tech trees"
+                hidden
+              >
+                Inspect stack
+              </button>
+            </article>
+            <article class="card" data-tilt>
+              <span class="card__icon"
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M7 10h6M10 7v6" /></svg
+              ></span>
+              <h3 class="card__title">Technical SEO</h3>
+              <p class="card__body">
+                Crawlable pages, search metadata,
+                <strong>structured data</strong> and performance checks. I
+                connect discoverability with web engineering.
+              </p>
+              <button
+                class="card__inspect"
+                type="button"
+                data-tree-jump="performance"
+                data-tool="Technical SEO"
+                aria-label="Inspect stack: Technical SEO, in the tech trees"
+                hidden
+              >
+                Inspect stack
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section"
+        id="experience"
+        aria-labelledby="experience-heading"
+        data-stage="03"
+        data-stage-name="Campaign"
+      >
+        <div class="wrap">
+          <div class="section__head">
+            <p class="stage-tag" aria-hidden="true">
+              <span>Stage 03</span> Campaign
+            </p>
+            <h2 class="section-title" id="experience-heading">
+              Professional experience
+            </h2>
+          </div>
+          <div class="experience-grid">
+            <article class="experience-card experience-card--current">
+              <p class="chapter" aria-hidden="true">
+                <span>Chapter 02</span
+                ><span class="chapter__state">In progress</span>
+              </p>
+              <p class="experience-card__date">June 2023 - Present</p>
+              <h3>Web Tech Lead Developer</h3>
+              <p class="experience-card__role">
+                Enterprise systems, cloud architecture, web and mobile
+                applications
+              </p>
+              <p>
+                I lead international development teams, review code and mentor
+                developers. I build applications with React, Next.js,
+                TypeScript, Python and PHP, deploy services on AWS and Azure,
+                and write AI automation tools in Rust.
+              </p>
+              <div class="lens" id="experience-lens" hidden>
+                <p class="lens__label" id="experience-lens-label">
+                  Highlight a domain
+                </p>
+                <div
+                  class="lens__chips"
+                  role="group"
+                  aria-labelledby="experience-lens-label"
+                ></div>
+                <p
+                  class="visually-hidden"
+                  id="experience-lens-status"
+                  role="status"
+                  aria-atomic="true"
+                ></p>
+              </div>
+              <ul class="experience-list" data-lens-list>
+                <li data-lens="platforms">
+                  Supported enterprise manufacturing and
+                  <strong>Product Lifecycle Management (PLM)</strong> systems in
+                  aerospace using CATIA, ENOVIA VPM and IBM Db2.
+                </li>
+                <li data-lens="frontend delivery">
+                  Built a <strong>serverless migration portal</strong> with
+                  React, TypeScript and Azure Functions to track, cancel and
+                  retry jobs.
+                </li>
+                <li data-lens="platforms delivery">
+                  Analyzed legacy database schemas, part revisions and duplicate
+                  records to plan <strong>enterprise data migrations</strong>.
+                </li>
+                <li data-lens="frontend platforms">
+                  Co-developed an
+                  <strong>AI-assisted platform for psychiatric care</strong> on
+                  the web, iOS and Android using
+                  <strong>Flutter and Dart</strong>. Built patient intake forms,
+                  assessments and real-time messaging.
+                </li>
+                <li data-lens="frontend">
+                  <strong>Next.js and TypeScript operations dashboard</strong>
+                  for a hotel group: grouped alert views, KPI health cards,
+                  inline assignment and notes.
+                </li>
+                <li data-lens="frontend">
+                  <strong>React and Gatsby booking front end</strong>: checkout
+                  state, safer redirects and cross-origin messages, and
+                  static-analysis security fixes.
+                </li>
+                <li data-lens="frontend">
+                  <strong>Decoupled React and Next.js interfaces</strong> with
+                  GraphQL and REST APIs.
+                </li>
+                <li data-lens="frontend delivery">
+                  Developed <strong>Python and FastAPI</strong> endpoints for
+                  patient intake, AI-generated clinical summaries and
+                  subscription billing. Added access checks and tests for
+                  subscription changes.
+                </li>
+                <li data-lens="delivery">
+                  Automated regional consent checks with
+                  <strong>Playwright and TrustArc</strong> and tested keyboard
+                  accessibility. Ran Jest in CI and migrated Storybook to Vite.
+                </li>
+                <li data-lens="platforms">
+                  <strong>Drupal platforms</strong> for financial content,
+                  streaming-service marketing sites and microsites, and hotel
+                  booking.
+                </li>
+                <li data-lens="frontend platforms">
+                  Built custom <strong>WordPress</strong> plugins, themes and
+                  integrations.
+                </li>
+                <li data-lens="platforms">
+                  <strong>Multilingual publishing</strong>, URL aliases,
+                  revision workflows, country availability and per-language
+                  previews across shared media CMS platforms.
+                </li>
+                <li data-lens="platforms delivery">
+                  Upgraded enterprise platforms to <strong>Drupal 11</strong>,
+                  preserved API compatibility and improved performance, security
+                  and deployments. Automated bulk publishing with Drush and
+                  delivered media through S3 and CloudFront.
+                </li>
+                <li data-lens="frontend platforms">
+                  <strong>Reusable Drupal components</strong> with Twig and
+                  Storybook, Marketo lead-generation forms, multilingual
+                  navigation and caching for a global cloud communications
+                  provider.
+                </li>
+                <li data-lens="delivery">
+                  <strong>Performance profiling</strong>, technical SEO,
+                  security and accessibility remediation.
+                </li>
+                <li data-lens="delivery">
+                  <strong>CI/CD</strong>, static analysis, cloud hosting and
+                  workflow automation. Lando/DDEV for local development, DDEV
+                  PHPUnit commands and GitHub Actions checks for a Drupal demo.
+                </li>
+              </ul>
+            </article>
+            <article class="experience-card">
+              <p class="chapter" aria-hidden="true">
+                <span>Chapter 01</span
+                ><span class="chapter__state">Complete</span>
+              </p>
+              <p class="experience-card__date">January 2013 - June 2023</p>
+              <h3>Earlier experience</h3>
+              <p class="experience-card__role">
+                Software development, technical leadership and enterprise
+                architecture
+              </p>
+              <p>
+                I started with database applications and went on to lead
+                development teams across education, publishing,
+                telecommunications, financial services and the public sector.
+              </p>
+              <ul class="experience-list">
+                <li>
+                  <strong>Enterprise architecture.</strong> Led migrations from
+                  legacy systems to microservices and separated React interfaces
+                  from Drupal backends.
+                </li>
+                <li>
+                  <strong>Full-stack development.</strong> Built database
+                  applications with Java, C#, ASP.NET and Oracle, and web
+                  applications with PHP, React and Angular.
+                </li>
+                <li>
+                  <strong>Payment systems.</strong> Built telecom portals where
+                  customers in Latin America could pay bills through CyberSource
+                  using Drupal and Angular.
+                </li>
+                <li>
+                  <strong>Cloud infrastructure.</strong> Automated AWS
+                  infrastructure with CloudFormation, ran workloads on Lambda
+                  and queued background tasks with SQS.
+                </li>
+                <li>
+                  <strong>API development.</strong> Connected React and Angular
+                  applications to Drupal JSON:API and built REST APIs for
+                  third-party integrations.
+                </li>
+                <li>
+                  <strong>Marketing technology.</strong> Integrated CRM systems
+                  and used Segment and Braze for customer analytics and
+                  personalization.
+                </li>
+                <li>
+                  <strong>Performance engineering.</strong> Used Redis, Varnish
+                  and CloudFront to cache content for high-traffic platforms.
+                </li>
+                <li>
+                  <strong>DevOps.</strong> Standardized local development with
+                  Docker and automated deployments with GitLab CI and Jenkins.
+                </li>
+                <li>
+                  <strong>Enterprise CMS.</strong> Migrated Drupal sites, built
+                  custom modules and themes, and supported platforms hosted on
+                  Acquia and Pantheon.
+                </li>
+                <li>
+                  <strong>Technical leadership.</strong> Guided architecture
+                  decisions, audited security and performance, reviewed code and
+                  mentored developers.
+                </li>
+              </ul>
+            </article>
+          </div>
+          <div class="experience-stack">
+            <p>Core stack</p>
+            <ul class="tags" aria-label="Core technical skills">
+              <li class="tag" data-tree-jump="engineering" data-tool="React">
+                React
+              </li>
+              <li class="tag" data-tree-jump="engineering" data-tool="Next.js">
+                Next.js
+              </li>
+              <li
+                class="tag"
+                data-tree-jump="engineering"
+                data-tool="TypeScript"
+              >
+                TypeScript
+              </li>
+              <li class="tag" data-tree-jump="engineering" data-tool="Node.js">
+                Node.js
+              </li>
+              <li class="tag" data-tree-jump="engineering" data-tool="Python">
+                Python
+              </li>
+              <li class="tag" data-tree-jump="engineering" data-tool="Rust">
+                Rust
+              </li>
+              <li class="tag" data-tree-jump="engineering" data-tool="GraphQL">
+                GraphQL
+              </li>
+              <li
+                class="tag"
+                data-tree-jump="engineering"
+                data-tool="REST APIs"
+              >
+                REST APIs
+              </li>
+              <li class="tag" data-tree-jump="architecture" data-tool="AWS EC2">
+                AWS
+              </li>
+              <li class="tag" data-tree-jump="delivery" data-tool="Docker">
+                Docker
+              </li>
+              <li
+                class="tag"
+                data-tree-jump="platforms"
+                data-tool="Drupal 7-11"
+              >
+                Drupal
+              </li>
+              <li class="tag" data-tree-jump="platforms" data-tool="WordPress">
+                WordPress
+              </li>
+              <li class="tag" data-tree-jump="platforms" data-tool="Pantheon">
+                Pantheon
+              </li>
+              <li class="tag" data-tree-jump="platforms" data-tool="Acquia">
+                Acquia
+              </li>
+              <li class="tag" data-tree-jump="platforms" data-tool="WP Engine">
+                WP Engine
+              </li>
+            </ul>
+            <a
+              class="btn btn--ghost"
+              href="Victor_Jimenez_CV.pdf"
+              download="Victor_Jimenez_CV.pdf"
+              data-achievement="recruiter"
+              >Download full CV</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section reveal"
+        id="work"
+        data-stage="04"
+        data-stage-name="Galaxy map"
+      >
+        <div class="wrap">
+          <div class="section__head">
+            <p class="stage-tag" aria-hidden="true">
+              <span>Stage 04</span> Galaxy map
+            </p>
+            <h2 class="section-title">Project experience</h2>
+            <p class="section-intro">
+              I have contributed to 65 professional projects across 12 sectors
+              as part of project teams. The map groups them by industry. Eight
+              examples cover work in psychiatric care, aerospace manufacturing,
+              cloud migration and other fields.
+            </p>
+          </div>
+
+          <div class="galaxy" id="galaxy" hidden>
+            <div class="galaxy__map">
+              <div class="galaxy__orbits" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="galaxy__core" aria-hidden="true">
+                <span class="galaxy__core-count">65</span>
+                <span class="galaxy__core-label">projects</span>
+              </div>
+              <ul
+                class="galaxy__planets"
+                id="galaxy-planets"
+                aria-label="Sector map: select a planet to scan its sector"
+              ></ul>
+            </div>
+            <div class="galaxy__scan" id="galaxy-scan">
+              <p class="galaxy__scan-kicker">Sector scanner</p>
+              <div class="galaxy__scan-body" id="galaxy-scan-body">
+                <p class="galaxy__scan-title">Awaiting target</p>
+                <p class="galaxy__scan-desc">
+                  Select a planet to scan its sector and log its projects.
+                </p>
+              </div>
+              <ul class="galaxy__tips">
+                <li>Select or tap a planet to scan it.</li>
+                <li>Arrow keys move between planets.</li>
+                <li>Each light circling a planet is one project.</li>
+                <li>Scan all 12 sectors to unlock Cartographer.</li>
+              </ul>
+              <div class="galaxy__progress">
+                <p>
+                  <span>Discovered</span>
+                  <span id="galaxy-found">0 / 65 projects</span>
+                </p>
+                <span class="meter" aria-hidden="true"
+                  ><span id="galaxy-meter"></span
+                ></span>
+              </div>
+              <p
+                class="visually-hidden"
+                id="galaxy-live"
+                role="status"
+                aria-atomic="true"
+              ></p>
+            </div>
+          </div>
+
+          <div class="work-controls" id="work-controls" hidden>
+            <fieldset class="filters-wrap">
+              <legend class="filters__legend">
+                Explore project experience
+              </legend>
+              <div class="filters" id="work-filters">
+                <span
+                  ><input
+                    class="filter-input visually-hidden"
+                    type="radio"
+                    name="work-filter"
+                    id="filter-all"
+                    value="all"
+                    checked
+                  /><label class="filter-chip" for="filter-all"
+                    >All</label
+                  ></span
+                >
+                <span
+                  ><input
+                    class="filter-input visually-hidden"
+                    type="radio"
+                    name="work-filter"
+                    id="filter-professional"
+                    value="professional"
+                  /><label class="filter-chip" for="filter-professional"
+                    >Professional projects</label
+                  ></span
+                >
+                <span
+                  ><input
+                    class="filter-input visually-hidden"
+                    type="radio"
+                    name="work-filter"
+                    id="filter-personal"
+                    value="personal"
+                  /><label class="filter-chip" for="filter-personal"
+                    >Personal projects</label
+                  ></span
+                >
+              </div>
+            </fieldset>
+
+            <p
+              class="work-status"
+              id="work-status"
+              role="status"
+              aria-atomic="true"
+            ></p>
+          </div>
+
+          <div class="work-grid" id="work-grid"></div>
+          <noscript>
+            <div class="work-fallback flow">
+              <h3>Professional contributions</h3>
+              <p>
+                I have contributed to 65 professional projects across 12 sectors
+                as part of project teams throughout my career.
+              </p>
+              <ul class="professional-sector-counts">
+                <li>Media and publishing: 8 projects</li>
+                <li>Education and learning: 10 projects</li>
+                <li>Healthcare and research: 6 projects</li>
+                <li>Commerce and business: 9 projects</li>
+                <li>Hospitality and travel: 5 projects</li>
+                <li>Financial services: 5 projects</li>
+                <li>Public-interest platforms: 10 projects</li>
+                <li>Property and housing: 2 projects</li>
+                <li>Legal and professional services: 3 projects</li>
+                <li>Telecommunications: 4 projects</li>
+                <li>Consumer applications: 2 projects</li>
+                <li>Aerospace manufacturing: 1 project</li>
+              </ul>
+              <h3>Selected professional work</h3>
+              <ul>
+                <li>
+                  <strong>Manufacturing and PLM</strong>. Supported aircraft
+                  manufacturing teams with product lifecycle management systems
+                  for assembly data and engineering releases.
+                </li>
+                <li>
+                  <strong>AI-assisted psychiatric care</strong>. Patients
+                  complete assessments and message their care team. Clinicians
+                  review AI-generated intake summaries and export reports as
+                  PDFs.
+                </li>
+                <li>
+                  <strong>Azure migration portal</strong>. Built a React portal
+                  that tracks database and file migrations. Teams can cancel
+                  jobs or resume them at the failed step.
+                </li>
+                <li>
+                  <strong>Enterprise data integration</strong>. Compared part
+                  revisions across legacy systems to identify duplicate records
+                  and define migration rules.
+                </li>
+                <li>
+                  <strong>Privacy and compliance automation</strong>. Tested how
+                  regional consent choices affect tracking and embedded media.
+                  Added keyboard checks for navigation and video playback.
+                </li>
+                <li>
+                  <strong>Telecom bill payments</strong>. Built portals for
+                  customers in Latin America to pay phone bills online.
+                  Integrated CyberSource with Drupal and Angular.
+                </li>
+                <li>
+                  <strong>Learning platform modernization</strong>. Led the move
+                  from legacy applications to microservices and connected React
+                  interfaces to Drupal through JSON:API.
+                </li>
+                <li>
+                  <strong>Deployment automation</strong>. Introduced Docker
+                  environments for Drupal teams and automated releases with
+                  GitLab CI and Jenkins.
+                </li>
+              </ul>
+              <h3>Personal projects</h3>
+              <ul>
+                <li>
+                  <strong>AI workflow tooling in Rust</strong>. Rust tools for
+                  multi-agent orchestration, an MCP server and a suite for web
+                  validations. Private repository.
+                </li>
+                <li>
+                  <strong>Video streaming platform</strong>. Next.js, GraphQL,
+                  Node.js and Redis for real-time updates, with automated AWS
+                  deployments. Private repository.
+                </li>
+                <li>
+                  <strong>Surco DJ</strong>. Spotify and YouTube playlists,
+                  guest requests and Wi-Fi device control. Private repository.
+                </li>
+                <li>
+                  <a href="https://github.com/victorstack-ai/skills-sentry"
+                    >Skills Sentry</a
+                  >. Python scanner that checks AI agent packages for security
+                  risks and reports findings in CI/CD pipelines.
+                </li>
+                <li>
+                  <a
+                    href="https://github.com/victorjimenezdev/m3-arquitecturas-resilientes"
+                    >Resilient AWS service</a
+                  >: diploma team project in Python on AWS Lambda.
+                </li>
+                <li>
+                  <a
+                    href="https://github.com/victorjimenezdev/m2-alerta-flota-python"
+                    >Fleet alert service</a
+                  >: diploma project in Python on AWS Lambda.
+                </li>
+                <li>
+                  <a href="https://github.com/victorjimenezdev/jiraextractor"
+                    >Jira ticket extractor</a
+                  >: JavaScript tool for structured ticket exports.
+                </li>
+              </ul>
+              <p>
+                <a
+                  href="https://github.com/victorjimenezdev/project_context_connector"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Project Context Connector for Drupal</a
+                >
+                and
+                <a
+                  href="https://github.com/victorjimenezdev/project-context-connector-wp"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Project Context Connector for WordPress</a
+                >
+                provide read-only site context for external tools.
+              </p>
+            </div>
+          </noscript>
+        </div>
+      </section>
+
+      <section
+        class="section reveal"
+        id="agent"
+        data-stage="05"
+        data-stage-name="Companion AI"
+      >
+        <div class="wrap">
+          <div class="section__head">
+            <p class="stage-tag" aria-hidden="true">
+              <span>Stage 05</span> Companion AI
+            </p>
+            <h2 class="section-title">Automation &amp; AI</h2>
+          </div>
+
+          <div class="feature">
+            <div class="flow">
+              <p class="feature__eyebrow">AI engineering and automation</p>
+              <h3>VictorStack AI</h3>
+              <p>
+                I build <strong>Rust</strong> tools to coordinate Claude, Codex,
+                Antigravity and Grok. A queue tracks each task so work can
+                resume after an interruption.
+              </p>
+              <p>
+                My MCP server connects agents to a suite for web validations. I
+                use it to check real pages, reproduce issues and review changes
+                before release. I share selected tools and write about what I
+                learn on VictorStack.
+              </p>
+              <ul class="pill-list">
+                <li class="pill" data-pill-target="#ability-ai">
+                  AI-assisted delivery
+                </li>
+                <li class="pill" data-pill-target="#writing-grid">
+                  Technical writing
+                </li>
+                <li
+                  class="pill"
+                  data-pill-target="[data-lens-list]"
+                  data-pill-lens="delivery"
+                >
+                  Release checks
+                </li>
+              </ul>
+              <div class="hero__actions">
+                <a
+                  class="btn btn--primary"
+                  href="https://github.com/victorstack-ai"
+                  target="_blank"
+                  rel="noopener"
+                  data-track="click_agent_cta"
+                  data-track-label="github"
+                >
+                  Personal public code
+                </a>
+                <a
+                  class="btn btn--ghost"
+                  href="https://victorstack-ai.github.io/agent-blog/?utm_source=portfolio&amp;utm_medium=referral&amp;utm_campaign=cross-site&amp;utm_content=featured-project"
+                  target="_blank"
+                  rel="noopener"
+                  data-track="click_agent_cta"
+                  data-track-label="blog"
+                >
+                  Read the blog
+                </a>
+              </div>
+            </div>
+            <a
+              class="feature__media"
+              href="https://victorstack-ai.github.io/agent-blog/?utm_source=portfolio&amp;utm_medium=referral&amp;utm_campaign=cross-site&amp;utm_content=featured-project"
+              target="_blank"
+              rel="noopener"
+              aria-label="Read the VictorStack AI blog"
+              data-track="click_agent_cta"
+              data-track-label="blog"
+              data-tilt
+            >
+              <picture>
+                <img
+                  src="victorstack-workflow.jpg"
+                  alt="A laptop feeds work through an inspection station with a return path for revisions."
+                  width="1672"
+                  height="941"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section reveal"
+        id="process"
+        data-stage="06"
+        data-stage-name="Launch sequence"
+      >
+        <div class="wrap">
+          <div class="section__head">
+            <p class="stage-tag" aria-hidden="true">
+              <span>Stage 06</span> Launch sequence
+            </p>
+            <h2 class="section-title">How I work</h2>
+            <p class="section-intro">
+              When I plan a migration, I start with one question. What must
+              still work the morning after the switch?
+            </p>
+          </div>
+          <div class="process__controls" id="process-controls" hidden>
+            <button
+              class="btn btn--primary btn--small"
+              id="process-next"
+              type="button"
+            >
+              Start the countdown
+            </button>
+            <p
+              class="process__status"
+              id="process-status"
+              role="status"
+              aria-atomic="true"
+            >
+              Step through the four stages, or select any stage.
+            </p>
+          </div>
+          <ol class="process">
+            <li class="process__item">
+              <p class="process__count" aria-hidden="true">T-3</p>
+              <h3 class="process__title">Discovery</h3>
+              <p class="process__body">
+                I walk through critical tasks with the people who use the
+                system. Together we define what to preserve, from customer
+                records to payment history.
+              </p>
+            </li>
+            <li class="process__item">
+              <p class="process__count" aria-hidden="true">T-2</p>
+              <h3 class="process__title">Architecture</h3>
+              <p class="process__body">
+                I map dependencies and compare migration options by downtime,
+                cost and risk. I document the order of the move and when to roll
+                back.
+              </p>
+            </li>
+            <li class="process__item">
+              <p class="process__count" aria-hidden="true">T-1</p>
+              <h3 class="process__title">Delivery</h3>
+              <p class="process__body">
+                I migrate a small sample first, reconcile records and test key
+                workflows. Each change goes through code review, automated
+                checks and accessibility testing.
+              </p>
+            </li>
+            <li class="process__item">
+              <p class="process__count" aria-hidden="true">Liftoff</p>
+              <h3 class="process__title">Handover</h3>
+              <p class="process__body">
+                I verify the release with the team, review monitoring and walk
+                through recovery steps. The team gets a runbook and training for
+                day-to-day operations.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section
+        class="section reveal"
+        id="writing"
+        data-stage="07"
+        data-stage-name="Captain's log"
+      >
+        <div class="wrap">
+          <div class="section__head">
+            <p class="stage-tag" aria-hidden="true">
+              <span>Stage 07</span> Captain's log
+            </p>
+            <h2 class="section-title">Latest writing</h2>
+            <p class="section-intro">
+              Field notes on production support, software security and how I
+              test AI-assisted workflows.
+            </p>
+            <a
+              class="section-link"
+              href="https://victorstack-ai.github.io/agent-blog/?utm_source=portfolio&amp;utm_medium=referral&amp;utm_campaign=cross-site&amp;utm_content=writing"
+              target="_blank"
+              rel="noopener"
+              >All articles</a
+            >
+          </div>
+          <div class="work-grid" id="writing-grid">
+            <p class="notice">Loading recent articles.</p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section reveal"
+        id="contact"
+        data-stage="08"
+        data-stage-name="Multiplayer"
+      >
+        <div class="wrap">
+          <div class="section__head">
+            <p class="stage-tag" aria-hidden="true">
+              <span>Stage 08</span> Multiplayer
+            </p>
+            <h2 class="section-title">Get in touch</h2>
+            <p class="section-intro">
+              Ready for co-op? Send a transmission on any channel.
+            </p>
+          </div>
+          <div class="contact__panel">
+            <div class="contact__email">
+              <a
+                class="contact__link"
+                href="mailto:victorcamilo.jimenezv@gmail.com"
+                data-track="click_contact"
+                data-track-label="email"
+              >
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                >
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="m3 7 9 6 9-6" />
+                </svg>
+                victorcamilo.jimenezv@gmail.com
+              </a>
+              <button
+                class="btn btn--ghost btn--small copy-email"
+                id="copy-email"
+                type="button"
+                hidden
+              >
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="9" y="9" width="11" height="11" rx="2" />
+                  <path d="M5 15V6a2 2 0 0 1 2-2h9" />
+                </svg>
+                <span class="copy-email__label">Copy email</span>
+              </button>
+            </div>
+            <a
+              class="contact__link"
+              href="https://www.linkedin.com/in/victor-j-8268a2266/"
+              target="_blank"
+              rel="noopener"
+              data-track="click_contact"
+              data-track-label="linkedin"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                />
+              </svg>
+              LinkedIn
+            </a>
+            <a
+              class="contact__link"
+              href="https://github.com/victorjimenezdev"
+              target="_blank"
+              rel="noopener"
+              data-track="click_contact"
+              data-track-label="github"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+                />
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap site-footer__inner">
+        <p>
+          <span data-year></span> Victor Jimenez. Built with Vite, vanilla
+          JavaScript and a hand-written WebGL shader.
+        </p>
+        <p>
+          <button
+            class="btn btn--ghost btn--small"
+            id="consent-reopen"
+            type="button"
+            hidden
+          >
+            Analytics preferences
+          </button>
+        </p>
+      </div>
+    </footer>
+
+    <button class="icon-btn to-top" id="to-top" type="button">
+      <span class="visually-hidden">Back to top</span>
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M18 15l-6-6-6 6" />
+      </svg>
+    </button>
+
+    <canvas class="fx" id="fx" aria-hidden="true"></canvas>
+
+    <div class="objective" id="objective" hidden>
+      <p class="objective__text">
+        <span class="objective__kicker">Next objective</span>
+        <span class="objective__goal" id="objective-goal"></span>
+      </p>
+      <button
+        class="btn btn--small btn--primary objective__go"
+        id="objective-go"
+        type="button"
+      >
+        Go
+      </button>
+      <button class="objective__close" id="objective-close" type="button">
+        <span class="visually-hidden">Hide next objective</span>
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+        >
+          <path d="M6 6l12 12M18 6 6 18" />
+        </svg>
+      </button>
+    </div>
+
+    <dialog class="boss" id="boss" aria-labelledby="boss-title">
+      <canvas class="boss__canvas" id="boss-canvas" aria-hidden="true"></canvas>
+      <div class="boss__card" id="boss-card">
+        <p class="boss__kicker">Final sequence complete</p>
+        <h2 class="boss__title" id="boss-title" tabindex="-1">Game complete</h2>
+        <p class="boss__lede">
+          You reached the end of the run. Here is the player you found.
+        </p>
+        <dl class="boss__stats">
+          <div>
+            <dt>Class</dt>
+            <dd>Senior Product Engineer &amp; Technical Lead</dd>
+          </div>
+          <div>
+            <dt>Experience</dt>
+            <dd>13+ years</dd>
+          </div>
+          <div>
+            <dt>Projects</dt>
+            <dd>65 in 12 sectors</dd>
+          </div>
+          <div>
+            <dt>Tech trees</dt>
+            <dd>6</dd>
+          </div>
+        </dl>
+        <div class="boss__actions">
+          <a
+            class="btn btn--primary"
+            href="Victor_Jimenez_CV.pdf"
+            download="Victor_Jimenez_CV.pdf"
+            data-achievement="recruiter"
+            >Download CV</a
+          >
+          <a class="btn btn--ghost" href="#contact" data-boss-close
+            >Get in touch</a
+          >
+        </div>
+      </div>
+      <button
+        class="btn btn--ghost btn--small boss__skip"
+        id="boss-skip"
+        type="button"
+      >
+        Close
+      </button>
+    </dialog>
+
+    <dialog class="quickjump" id="quickjump" aria-labelledby="quickjump-title">
+      <div class="quickjump__panel">
+        <p class="quickjump__title" id="quickjump-title">Quick jump</p>
+        <label class="visually-hidden" for="quickjump-filter"
+          >Filter sections and actions</label
+        >
+        <input
+          class="quickjump__filter"
+          id="quickjump-filter"
+          type="text"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="Type a section or action"
+        />
+        <ul class="quickjump__list" id="quickjump-list">
+          <li><a data-qj href="#profile">Player profile</a></li>
+          <li><a data-qj href="#expertise">Core expertise</a></li>
+          <li>
+            <a data-qj href="#experience">Professional experience</a>
+          </li>
+          <li><a data-qj href="#work">Project experience</a></li>
+          <li><a data-qj href="#agent">Automation &amp; AI</a></li>
+          <li><a data-qj href="#process">How I work</a></li>
+          <li><a data-qj href="#writing">Latest writing</a></li>
+          <li><a data-qj href="#contact">Get in touch</a></li>
+          <li>
+            <button
+              type="button"
+              data-qj
+              data-qj-action="theme"
+              data-keywords="dark light mode"
+            >
+              Switch theme
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              data-qj
+              data-qj-action="copy"
+              data-keywords="mail contact"
+            >
+              Copy email address
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              data-qj
+              data-qj-action="cv"
+              data-keywords="resume pdf"
+            >
+              Download CV
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              data-qj
+              data-qj-action="quests"
+              data-keywords="achievements trophies"
+            >
+              Open quest log
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              data-qj
+              data-qj-action="finale"
+              data-keywords="boss game"
+            >
+              Launch final sequence
+            </button>
+          </li>
+        </ul>
+        <p class="quickjump__empty" id="quickjump-empty" hidden>
+          Nothing matches. Try “work” or “CV”.
+        </p>
+        <p class="quickjump__hint">
+          <kbd>Enter</kbd> runs the first match. <kbd>Esc</kbd> closes.
+        </p>
+      </div>
+    </dialog>
+
+    <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+    <div
+      class="consent"
+      id="consent"
+      role="dialog"
+      aria-labelledby="consent-title"
+      aria-modal="false"
+    >
+      <p class="visually-hidden" id="consent-title">Analytics consent</p>
+      <p class="consent__text">
+        I use Google Analytics to see which work people find useful. Nothing is
+        loaded and no cookie is set unless you accept.
+      </p>
+      <div class="consent__actions">
+        <button
+          class="btn btn--primary btn--small"
+          id="consent-accept"
+          type="button"
+        >
+          Accept
+        </button>
+        <button
+          class="btn btn--ghost btn--small"
+          id="consent-decline"
+          type="button"
+        >
+          Decline
+        </button>
+      </div>
+    </div>
+
+    <template id="work-card-template">
+      <article class="work-card work-card--sector">
+        <div class="work-card__art">
+          <span class="work-card__kicker"></span>
+          <span class="work-card__platform"></span>
+        </div>
+        <div class="work-card__body">
+          <p class="work-card__kind"></p>
+          <h3 class="work-card__title"></h3>
+          <p class="work-card__desc"></p>
+          <span class="work-card__share" aria-hidden="true"
+            ><span class="work-card__share-fill"></span
+          ></span>
+          <p class="work-card__repo" hidden>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              width="16"
+              height="16"
+            >
+              <path
+                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+              />
+            </svg>
+            Public repository on GitHub
+          </p>
+          <ul class="tags"></ul>
+          <button
+            class="btn btn--ghost btn--small work-card__locate"
+            type="button"
+            hidden
+          >
+            Locate on map
+          </button>
+        </div>
+      </article>
+    </template>
+
+    <template id="post-card-template">
+      <article class="work-card" data-tilt>
+        <div class="work-card__media">
+          <img
+            alt=""
+            width="800"
+            height="450"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="work-card__body">
+          <h3 class="work-card__title">
+            <a target="_blank" rel="noopener"></a>
+          </h3>
+          <p class="work-card__desc"></p>
+          <p class="post-card__meta">
+            <span data-reactions></span>
+            <time data-published></time>
+          </p>
+        </div>
+      </article>
+    </template>
+
+  </body>
+</html>

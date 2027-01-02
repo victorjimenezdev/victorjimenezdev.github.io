@@ -1,0 +1,17 @@
+{
+  "name": "Victor Jimenez Portfolio",
+  "short_name": "VictorDev",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f2e7",
+  "theme_color": "#f6f2e7",
+  "description": "Victor Jimenez - Senior Product Engineer & Technical Lead",
+  "icons": [
+    {
+      "src": "icons/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
